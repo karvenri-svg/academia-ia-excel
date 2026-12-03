@@ -38,7 +38,7 @@ window.PRESENTACIONES = [
       { t: "tarjetas", titulo: "Mis cursos", items: [
         { h: "IA desde cero", p: "7 clases cortas para empezar a usar ChatGPT en tu día a día: correos, resúmenes, archivos y fotos.", precio: "Gratis" },
         { h: "IA + Excel", p: "8 clases para que la IA te haga fórmulas, limpie bases, arme reportes y automatice tareas.", precio: "990 MXN" },
-        { h: "IA + Excel con grupo en vivo", p: "El curso completo más 4 sesiones en vivo por Zoom los sábados y grupo de WhatsApp.", precio: "1,690 MXN" }
+        { h: "IA + Excel con grupo en vivo", p: "El curso completo más 4 sesiones en vivo por Zoom los sábados y grupo de WhatsApp.", precio: "1,990 MXN" }
       ] },
       { t: "lista", titulo: "Qué vas a poder hacer con IA + Excel", items: ["Pedirle a la IA la fórmula exacta que necesitas", "Entender fórmulas que heredaste y encontrar errores", "Limpiar una base de 1,000 clientes en minutos", "Responder las preguntas de tu jefe con tablas dinámicas", "Encontrar fugas de dinero en un archivo de gastos", "Terminar con tu propio dashboard de ventas"] },
       { t: "pasos", titulo: "Cómo inscribirte", items: ["Mándame mensaje por Facebook o WhatsApp", "Te envío el link de pago de Mercado Pago (tarjeta, transferencia o efectivo)", "Recibes por correo la carpeta del curso con videos y archivos", "Empiezas cuando quieras, a tu ritmo"] },
@@ -172,7 +172,7 @@ window.CURSOS = [
     id: "ia-excel-vivo",
     nombre: "IA + Excel con grupo en vivo",
     gancho: "Todo el curso IA + Excel más 4 sesiones en vivo por Zoom los sábados.",
-    precio: "1,690 MXN",
+    precio: "1,990 MXN",
     incluye: ["Todo lo del curso IA + Excel", "4 sesiones en vivo (sábados 19:00 a 21:00)", "Grabaciones de las sesiones en esta página", "Grupo de WhatsApp"],
     incluyeCursos: ["ia-excel"],
     sesiones: ["Sesión 1 · Fórmulas y dudas", "Sesión 2 · Limpieza y tablas dinámicas", "Sesión 3 · Análisis de gastos y macros", "Sesión 4 · Revisión de dashboards"],

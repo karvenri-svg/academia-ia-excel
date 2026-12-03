@@ -323,7 +323,7 @@ const state = { user: null, access: new Set(), prog: new Set(), tab: 'diapositiv
 async function refresh() { state.user = await API.session(); state.access = await API.access(); state.prog = await API.progress(); }
 function navHTML() {
   return `<a href="#inicio">Inicio</a><a href="#cursos">Cursos</a><a href="#presentacion">Presentación</a>` +
-    (state.user ? `<a href="#mis-cursos">Mis cursos</a>${state.user.admin ? '<a href="#admin">Panel</a>' : ''}<a href="#entrar">Mi cuenta</a>` : `<a href="#entrar" style="background:var(--g);color:#fff">Entrar</a>`);
+    (state.user ? `<a href="#mis-cursos">Mis cursos</a>${state.user.admin ? '<a href="#admin">Panel</a>' : ''}<a href="#entrar">Mi cuenta</a>` : `<a href="#entrar" style="background:var(--mb);color:#fff">Entrar</a>`);
 }
 let lastRoute = '';
 async function render() {
