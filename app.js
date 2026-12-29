@@ -27,17 +27,17 @@ function demoAPI() {
   const KEY = 'kv_demo_v1';
   const seed = () => {
     const now = Date.now(), day = 864e5, vis = [];
-    const rutas = ['inicio', 'curso-ia-excel', 'curso-ia-desde-cero', 'c-ia-desde-cero-1', 'c-ia-excel-1', 'c-ia-excel-3', 'mis-cursos', 'presentacion'];
+    const rutas = ['inicio', 'curso-intermedio', 'curso-clase-muestra', 'c-clase-muestra-1', 'c-intermedio-1', 'c-intermedio-3', 'mis-cursos', 'presentacion'];
     for (let i = 29; i >= 0; i--) { const n = 6 + ((i * 7) % 11) + (i < 10 ? 8 : 0); for (let k = 0; k < n; k++) vis.push({ ruta: rutas[(i + k) % rutas.length], email: k % 3 ? null : 'ana@ejemplo.com', creado: now - i * day - k * 3e5 }); }
     return {
       user: null,
       alumnos: [{ email: 'ana@ejemplo.com', nombre: 'Ana López', creado: now - 20 * day, ultimo: now - day }, { email: 'luis@ejemplo.com', nombre: 'Luis Pérez', creado: now - 9 * day, ultimo: now - 3 * day }, { email: 'sofia@ejemplo.com', nombre: 'Sofía Ruiz', creado: now - 2 * day, ultimo: now - 2 * day }],
-      inscripciones: [{ email: 'ana@ejemplo.com', curso_id: 'ia-excel', creado: now - 20 * day }, { email: 'luis@ejemplo.com', curso_id: 'ia-excel-vivo', creado: now - 9 * day }],
+      inscripciones: [{ email: 'ana@ejemplo.com', curso_id: 'intermedio', creado: now - 20 * day }, { email: 'luis@ejemplo.com', curso_id: 'principiante', creado: now - 9 * day }],
       dudas: [
-        { id: 1, curso_id: 'ia-excel', leccion: 1, email: 'ana@ejemplo.com', nombre: 'Ana López', pregunta: 'Mi Excel no tiene BUSCARX, ¿qué uso?', respuesta: 'Pídele a ChatGPT la misma fórmula con BUSCARV y dile en qué columna está cada dato. Funciona igual.', creado: now - 5 * day },
-        { id: 2, curso_id: 'ia-excel', leccion: 3, email: 'luis@ejemplo.com', nombre: 'Luis Pérez', pregunta: '¿Puedo limpiar los teléfonos sin fórmulas?', respuesta: '', creado: now - day }
+        { id: 1, curso_id: 'intermedio', leccion: 1, email: 'ana@ejemplo.com', nombre: 'Ana López', pregunta: 'Mi Excel no tiene BUSCARX, ¿qué uso?', respuesta: 'Pídele a Copilot la misma fórmula con BUSCARV y dile en qué columna está cada dato. Funciona igual.', creado: now - 5 * day },
+        { id: 2, curso_id: 'intermedio', leccion: 3, email: 'luis@ejemplo.com', nombre: 'Luis Pérez', pregunta: '¿Puedo limpiar los teléfonos sin fórmulas?', respuesta: '', creado: now - day }
       ],
-      progreso: { 'ana@ejemplo.com': ['ia-excel:1', 'ia-excel:2', 'ia-desde-cero:1'] },
+      progreso: { 'ana@ejemplo.com': ['intermedio:1', 'intermedio:2'] },
       videos: {}, visitas: vis
     };
   };
@@ -178,9 +178,9 @@ function vInicio() {
   const cards = CURSOS.map(c => `<article class="card"><h3>${esc(c.nombre)}</h3><p class="mute">${esc(c.gancho)}</p><div class="price">${esc(c.precio)}</div>
     <ul class="tick">${c.incluye.map(x => `<li>${esc(x)}</li>`).join('')}</ul><a class="btn" style="margin-top:auto" href="#curso-${esc(c.id)}">Ver curso</a></article>`).join('');
   return `<section class="hero band"><div class="wrap">
-    <div><h1>Aprende a usar la IA en tu trabajo, sin complicarte</h1>
-      <p class="lead">Cursos cortos de inteligencia artificial y Excel para gente que trabaja. Clases que ves en el celular, retos de 5 minutos y solo dos herramientas: Excel y ChatGPT gratis.</p>
-      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn ac" href="#curso-ia-desde-cero">Empieza gratis</a><a class="btn ghost" style="color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff66" href="#cursos">Ver cursos</a></div></div>
+    <div><h1>Excel con IA para gente que trabaja</h1>
+      <p class="lead">Cursos grabados y cortos de Excel con inteligencia artificial. Clases que ves en el celular, retos opcionales de 5 minutos y Copilot dentro de Excel, o la app gratis al lado.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn ac" href="#curso-clase-muestra">Empieza con la clase muestra</a><a class="btn ghost" style="color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff66" href="#cursos">Ver cursos</a></div></div>
     <div class="sheet" aria-label="Ejemplo: la IA llena una hoja de Excel">
       <div class="bar"><b style="color:#107c41">fx</b><div class="fx">=BUSCARX(D2,Catalogo!A:A,Catalogo!D:D)</div></div>
       <div class="grid">
@@ -193,15 +193,15 @@ function vInicio() {
       </div>
       <div class="ask"><b>Prompt</b><span>“El código está en la columna D y el catálogo en otra hoja. Dame la fórmula para traer el precio.”</span></div>
     </div></div></section>
-  <section class="band" id="cursos"><div class="wrap"><h2>Cursos</h2><p class="mute" style="margin-top:8px">Empieza con el gratis; si te sirve, sigue con Excel.</p><div class="cards">${cards}</div></div></section>
+  <section class="band" id="cursos"><div class="wrap"><h2>Cursos</h2><p class="mute" style="margin-top:8px">Empieza con la clase muestra. Si ya compraste Principiante, tienes $200 de descuento en el Intermedio o en una asesoría.</p><div class="cards">${cards}</div></div></section>
   <section class="band green"><div class="wrap split">
     <div><h2>Pensado para gente que trabaja</h2><ul class="tick" style="margin-top:20px">
       <li>Sin tareas obligatorias: cada clase deja un reto opcional de 5 minutos</li><li>Clases cortas que puedes ver en el celular</li>
-      <li>Solo necesitas Excel y ChatGPT gratis</li><li>Ejemplos reales de oficina: pedidos, clientes, ventas y gastos</li><li>Tus dudas se responden dentro de cada clase</li></ul></div>
-    <div><h2>Cómo inscribirte</h2><ol class="steps"><li>Escríbeme por Facebook o WhatsApp</li><li>Te mando el link de pago de Mercado Pago</li><li>Activo tu curso con tu correo</li><li>Entras aquí con tu correo y empiezas cuando quieras</li></ol></div>
+      <li>Solo necesitas Excel: con Copilot dentro o con la app gratis al lado</li><li>Ejemplos de oficina con datos inventados: pedidos, entregas, proveedores e inventario</li><li>Tus dudas se responden dentro de cada clase</li></ul></div>
+    <div><h2>Cómo inscribirte</h2><ol class="steps"><li>Escríbeme por Facebook o WhatsApp</li><li>Te mando el link de pago de Mercado Pago o los datos para transferencia</li><li>Activo tu curso con tu correo</li><li>Entras aquí con tu correo y empiezas cuando quieras</li></ol></div>
   </div></section>
   <section class="band"><div class="wrap split">
-    <div><h2>Quién soy</h2><p style="margin-top:14px">Soy ${esc(P.nombre || 'Karla Vargas Bautista')}, Técnica en Informática. Desde 2024 doy cursos de Excel en línea a estudiantes y profesionistas. Ahora sumo la inteligencia artificial para que hagas en minutos lo que antes te tomaba horas.</p>
+    <div><h2>Quién soy</h2><p style="margin-top:14px">Soy ${esc(P.nombre || 'Karla Vargas Bautista')}. Desde 2024 doy cursos de Excel en línea a estudiantes y profesionistas. Ahora sumo la inteligencia artificial para que hagas en minutos lo que antes te tomaba horas.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px">${contacto('Hola Karla, quiero información de los cursos')}<a class="btn ghost" href="#presentacion">Ver presentación</a></div></div>
     <div class="card"><h3>¿Ya eres alumna o alumno?</h3><p class="mute">Entra con el correo con el que te inscribiste para ver tus clases, archivos y dudas.</p><a class="btn" href="#entrar">Entrar a mis cursos</a></div>
   </div></section>`;
@@ -210,12 +210,12 @@ function vCurso(c) {
   const ls = lecciones(c);
   const acc = state.access.has(c.id);
   return `<section class="band green"><div class="wrap split">
-    <div><p class="pill">${c.gratis ? 'Curso gratis' : 'Curso'}</p><h1 style="margin-top:12px">${esc(c.nombre)}</h1><p style="margin:14px 0 20px;font-size:18px">${esc(c.gancho)}</p>
+    <div><p class="pill">${c.servicio ? 'Asesoría' : c.proximamente ? 'Próximamente' : 'Curso'}</p><h1 style="margin-top:12px">${esc(c.nombre)}</h1><p style="margin:14px 0 20px;font-size:18px">${esc(c.gancho)}</p>
       <div class="price">${esc(c.precio)}</div><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px">
-      ${acc ? `<a class="btn" href="#c-${esc(c.id)}-1">Ir a mi curso</a>` : c.gratis ? `<a class="btn ac" href="#entrar">Entrar gratis con mi correo</a>` : contacto('Hola Karla, quiero inscribirme a ' + c.nombre)}</div></div>
+      ${acc && !c.servicio ? `<a class="btn" href="#c-${esc(c.id)}-1">Ir a mi curso</a>` : c.proximamente ? contacto('Hola Karla, avísame cuando salga ' + c.nombre) : c.servicio ? contacto('Hola Karla, quiero una asesoría personalizada') : contacto('Hola Karla, quiero inscribirme a ' + c.nombre)}</div></div>
     <div class="card"><h3>Incluye</h3><ul class="tick">${c.incluye.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div></section>
-  <section class="band"><div class="wrap"><h2>Temario</h2><div class="list" style="margin-top:20px">
-    ${ls.map(l => `<div class="row"><b>Clase ${l.n}</b><span class="grow">${esc(l.titulo)}</span><span class="mute small">${esc(l.sub)}</span></div>`).join('')}</div></div></section>`;
+  ${ls.length ? `<section class="band"><div class="wrap"><h2>Temario</h2><div class="list" style="margin-top:20px">
+    ${ls.map(l => `<div class="row"><b>Clase ${l.n}</b><span class="grow">${esc(l.titulo)}</span><span class="mute small">${esc(l.sub)}</span></div>`).join('')}</div></div></section>` : ''}`;
 }
 function vPresentacion() {
   const d = deck(state.deck) || DECKS[0];
@@ -231,12 +231,12 @@ function vEntrar() {
     <p class="mute">${API.demo ? 'Prueba la página como alumna o como administradora.' : 'Escribe tu correo y te mandamos un enlace para entrar. No necesitas contraseña.'}</p>
     <div><label for="em">Correo</label><input id="em" type="email" required autocomplete="email" placeholder="tucorreo@gmail.com"></div>
     <button type="submit">${API.demo ? 'Entrar con este correo' : 'Mandarme el enlace'}</button>
-    ${API.demo ? `<div style="display:grid;gap:10px"><button type="button" class="ghost" data-demo="ana">Entrar como alumna (Ana, curso IA + Excel)</button><button type="button" class="ghost" data-demo="admin">Entrar como administradora</button></div>` : ''}
+    ${API.demo ? `<div style="display:grid;gap:10px"><button type="button" class="ghost" data-demo="ana">Entrar como alumna (Ana, curso Intermedio)</button><button type="button" class="ghost" data-demo="admin">Entrar como administradora</button></div>` : ''}
   </form></section>`;
 }
 function vMisCursos() {
   if (!state.user) return needLogin();
-  const cards = CURSOS.map(c => { const ok = state.access.has(c.id); const ls = lecciones(c); const done = ls.filter(l => state.prog.has(c.id + ':' + l.n)).length;
+  const cards = CURSOS.filter(c => !c.servicio && !c.proximamente).map(c => { const ok = state.access.has(c.id); const ls = lecciones(c); const done = ls.filter(l => state.prog.has(c.id + ':' + l.n)).length;
     return `<article class="card ${ok ? '' : 'lock'}"><p class="pill ${ok ? '' : 'ac'}">${ok ? 'Activo' : 'Sin acceso'}</p><h3>${esc(c.nombre)}</h3>
     ${ok ? `<div class="prog" aria-label="Avance"><i style="width:${ls.length ? Math.round(done / ls.length * 100) : 0}%"></i></div><p class="small mute">${done} de ${ls.length} clases vistas</p><a class="btn" href="#c-${esc(c.id)}-1">Entrar</a>`
       : `<p class="mute">${esc(c.gancho)}</p><a class="btn ghost" href="#curso-${esc(c.id)}">Ver cómo inscribirme</a>`}</article>`; }).join('');
@@ -287,9 +287,9 @@ async function vAdmin() {
   if (t === 'alumnos') {
     const al = await API.alumnos();
     body = `<form id="grant" class="row" style="margin-bottom:16px"><div class="grow" style="min-width:220px"><label for="ge">Correo del alumno (después de confirmar su pago)</label><input id="ge" type="email" required placeholder="correo@gmail.com"></div>
-      <div style="min-width:200px"><label for="gc">Curso</label><select id="gc">${CURSOS.filter(c => !c.gratis).map(c => `<option value="${esc(c.id)}">${esc(c.nombre)}</option>`).join('')}</select></div><button type="submit" style="align-self:flex-end">Activar curso</button></form>
+      <div style="min-width:200px"><label for="gc">Curso</label><select id="gc">${CURSOS.filter(c => !c.gratis && !c.proximamente).map(c => `<option value="${esc(c.id)}">${esc(c.nombre)}</option>`).join('')}</select></div><button type="submit" style="align-self:flex-end">Activar curso</button></form>
       <div class="scroll"><table class="stack"><thead><tr><th>Alumno</th><th>Cursos activos</th><th>Registro</th><th>Última entrada</th></tr></thead><tbody>
-      ${al.map(a => `<tr><td><b>${esc(a.nombre || '—')}</b><br><span class="mute small">${esc(a.email)}</span></td><td>${a.cursos.map(cid => `<span class="pill">${esc((curso(cid) || {}).nombre || cid)} <button class="ghost" style="min-height:24px;padding:0 6px" data-rev="${esc(a.email)}|${esc(cid)}" aria-label="Quitar acceso">×</button></span>`).join(' ') || '<span class="mute small">Solo curso gratis</span>'}</td><td>${a.creado ? fecha(a.creado) : '—'}</td><td>${a.ultimo ? fecha(a.ultimo) : '—'}</td></tr>`).join('')}</tbody></table></div>`;
+      ${al.map(a => `<tr><td><b>${esc(a.nombre || '—')}</b><br><span class="mute small">${esc(a.email)}</span></td><td>${a.cursos.map(cid => `<span class="pill">${esc((curso(cid) || {}).nombre || cid)} <button class="ghost" style="min-height:24px;padding:0 6px" data-rev="${esc(a.email)}|${esc(cid)}" aria-label="Quitar acceso">×</button></span>`).join(' ') || '<span class="mute small">Sin cursos</span>'}</td><td>${a.creado ? fecha(a.creado) : '—'}</td><td>${a.ultimo ? fecha(a.ultimo) : '—'}</td></tr>`).join('')}</tbody></table></div>`;
   } else if (t === 'dudas') {
     const ds = await API.todasDudas(); const pend = ds.filter(d => !d.respuesta);
     body = `<p class="mute" style="margin-bottom:12px">${pend.length} sin responder</p><div class="list">${[...pend, ...ds.filter(d => d.respuesta)].map(d => `<div class="q"><p><b>${esc(d.nombre || d.email)}</b> · <span class="small">${esc((curso(d.curso_id) || {}).nombre || d.curso_id)}, clase ${esc(d.leccion)}</span> <span class="mute small">${fecha(d.creado)}</span></p><p>${esc(d.pregunta)}</p>

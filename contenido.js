@@ -32,104 +32,112 @@ window.PRESENTACIONES = [
     nombre: "Portafolio y cursos",
     para: "Para mandar a clientes por WhatsApp o Facebook",
     slides: [
-      { t: "portada", etiqueta: "Portafolio 2027", titulo: "Aprende a usar la IA en tu trabajo, sin complicarte", sub: "Cursos de IA y Excel pensados para gente que trabaja" },
-      { t: "idea", titulo: "Quién soy", texto: "Soy Karla Vargas Bautista, Técnica en Informática. Desde 2024 doy cursos de Excel en línea por Zoom a estudiantes y profesionistas. Ahora sumo la inteligencia artificial para que hagas en minutos lo que antes te tomaba horas." },
-      { t: "lista", titulo: "Cómo enseño", items: ["Clases cortas que puedes ver en el celular", "Sin tareas obligatorias: cada clase deja un reto opcional de 5 minutos", "Solo necesitas Excel y ChatGPT gratis", "Ejemplos de oficina reales: pedidos, clientes, ventas y gastos", "Te respondo dudas por WhatsApp"] },
-      { t: "tarjetas", titulo: "Mis cursos", items: [
-        { h: "IA desde cero", p: "7 clases cortas para empezar a usar ChatGPT en tu día a día: correos, resúmenes, archivos y fotos.", precio: "Gratis" },
-        { h: "IA + Excel", p: "8 clases para que la IA te haga fórmulas, limpie bases, arme reportes y automatice tareas.", precio: "990 MXN" },
-        { h: "IA + Excel con grupo en vivo", p: "El curso completo más 4 sesiones en vivo por Zoom los sábados y grupo de WhatsApp.", precio: "1,990 MXN" }
+      { t: "portada", etiqueta: "Excel + IA 2027", titulo: "Excel con IA para gente que trabaja", sub: "Cursos grabados, cortos y a tu ritmo" },
+      { t: "idea", titulo: "Quién soy", texto: "Soy Karla Vargas Bautista. Desde 2024 doy cursos de Excel en línea a estudiantes y profesionistas. Ahora sumo la inteligencia artificial para que hagas en minutos lo que antes te tomaba horas." },
+      { t: "lista", titulo: "Cómo enseño", items: ["Clases grabadas y cortas que puedes ver en el celular", "Sin tareas obligatorias: cada clase deja un reto opcional de 5 minutos", "Usamos Copilot dentro de Excel, o la app gratis al lado, para que no te cueste más", "Ejemplos de oficina con datos inventados: pedidos, entregas, proveedores e inventario"] },
+      { t: "tarjetas", titulo: "Cursos", items: [
+        { h: "Clase muestra", p: "25 minutos: cómo tener la IA en tu Excel, una fórmula grande sin sabértela y un gráfico en un minuto.", precio: "$99" },
+        { h: "Principiante", p: "6 clases (unos 60 min) para quien casi no ha usado Excel.", precio: "$399" },
+        { h: "Intermedio", p: "8 clases (unas 3 h) para quien ya usa Excel en el trabajo. El curso fuerte.", precio: "$990" },
+        { h: "Asesoría personalizada", p: "Una sesión en vivo solo contigo, para tus dudas o tu archivo.", precio: "$500" }
       ] },
-      { t: "lista", titulo: "Qué vas a poder hacer con IA + Excel", items: ["Pedirle a la IA la fórmula exacta que necesitas", "Entender fórmulas que heredaste y encontrar errores", "Limpiar una base de 1,000 clientes en minutos", "Responder las preguntas de tu jefe con tablas dinámicas", "Encontrar fugas de dinero en un archivo de gastos", "Terminar con tu propio dashboard de ventas"] },
-      { t: "pasos", titulo: "Cómo inscribirte", items: ["Mándame mensaje por Facebook o WhatsApp", "Te envío el link de pago de Mercado Pago (tarjeta, transferencia o efectivo)", "Recibes por correo la carpeta del curso con videos y archivos", "Empiezas cuando quieras, a tu ritmo"] },
-      { t: "cierre", titulo: "¿Empezamos?", texto: "Escríbeme y te mando el Curso 1 gratis para que conozcas mi forma de enseñar." }
+      { t: "idea", titulo: "$200 de descuento", texto: "Si ya compraste Principiante, tienes $200 de descuento en el Intermedio o en una asesoría (en uno de los dos)." },
+      { t: "lista", titulo: "Los 4 pilares", items: ["La IA no es mala: es una ayuda", "Entiende lo que necesitas antes de pedirlo", "Lee antes de usar, también el archivo que te pasan", "No compartas datos personales"] },
+      { t: "pasos", titulo: "Cómo inscribirte", items: ["Mándame mensaje por Facebook o WhatsApp", "Te envío el link de pago de Mercado Pago o los datos para transferencia", "Activo tu curso con tu correo", "Entras a esta página y empiezas cuando quieras"] },
+      { t: "cierre", titulo: "¿Empezamos?", texto: "Escríbeme y empieza con la clase muestra." }
     ]
   },
   {
-    id: "curso-1",
-    nombre: "Curso 1 · IA desde cero",
-    para: "7 clases · para grabar o presentar en vivo",
+    id: "clase-muestra",
+    nombre: "Clase muestra",
+    para: "1 clase de 25 minutos",
     slides: [
-      { t: "portada", etiqueta: "Curso 1", titulo: "IA desde cero", sub: "Usa la inteligencia artificial en tu trabajo desde hoy" },
-
-      { t: "portada", etiqueta: "Clase 1", titulo: "Qué es la IA y qué no es", sub: "12 minutos" },
-      { t: "idea", titulo: "La IA predice, no sabe", texto: "La IA escribe la palabra más probable que sigue. Por eso redacta muy bien, pero a veces inventa datos con mucha seguridad." },
-      { t: "lista", titulo: "Mitos", items: ["No piensa como una persona", "No sabe todo lo que pasa hoy", "No te quita el trabajo si aprendes a usarla"] },
-      { t: "idea", titulo: "Regla de oro", texto: "La IA es un becario muy rápido: hace el borrador, tú revisas y firmas." },
-      { t: "reto", titulo: "Reto de 5 minutos", texto: "Hazle a ChatGPT una pregunta de tu trabajo y revisa si algo suena inventado." },
-
-      { t: "portada", etiqueta: "Clase 2", titulo: "Tu herramienta: ChatGPT gratis", sub: "12 minutos" },
-      { t: "pasos", titulo: "Déjalo listo", items: ["Crea tu cuenta gratis con tu correo", "Instala la app en tu celular", "Conoce la pantalla: dónde escribir, dónde ver tus chats y cómo subir archivos"] },
-      { t: "idea", titulo: "¿Y las demás IAs?", texto: "Claude, Gemini y Copilot hacen cosas parecidas. Si ya usas alguna, sirve igual. En el curso usamos solo ChatGPT gratis." },
-      { t: "reto", titulo: "Reto de 5 minutos", texto: "Instala la app y hazle tu primera pregunta." },
-
-      { t: "portada", etiqueta: "Clase 3", titulo: "Prompts que sí funcionan", sub: "20 minutos" },
-      { t: "pasos", titulo: "La fórmula de 4 partes", items: ["Rol: \"Eres asistente administrativa\"", "Contexto: \"Mi jefe me pidió el reporte para el viernes y el proveedor no me ha mandado los datos\"", "Tarea: \"Escribe un correo pidiendo pasarlo al lunes\"", "Formato: \"Máximo 5 líneas, tono profesional pero cercano\""] },
-      { t: "lista", titulo: "Trucos", items: ["Pide cambios en el mismo chat: \"más corto\", \"menos formal\"", "Pídele 3 opciones y elige", "Dile que te haga preguntas antes de responder"] },
-      { t: "reto", titulo: "Reto de 5 minutos", texto: "Reescribe con la fórmula un solo prompt, por ejemplo \"haz un resumen\"." },
-
-      { t: "portada", etiqueta: "Clase 4", titulo: "IA en el día a día", sub: "18 minutos" },
-      { t: "lista", titulo: "5 usos que te ahorran horas", items: ["Correos difíciles: cobrar sin perder al cliente", "Resúmenes: 5 puntos y tus pendientes", "Lluvia de ideas para promociones", "Traducciones con el tono correcto", "Planear tu semana con prioridades"] },
-      { t: "reto", titulo: "Reto de 5 minutos", texto: "Redacta con IA un correo que tengas pendiente hoy." },
-
-      { t: "portada", etiqueta: "Clase 5", titulo: "Trabajar con archivos y fotos", sub: "15 minutos" },
-      { t: "lista", titulo: "Lo que puedes subir", items: ["Un PDF largo: pide 5 puntos y qué páginas leer", "Una foto de un ticket: pide la tabla de conceptos y montos", "Una foto del pizarrón: pide la minuta de la junta", "Notas desordenadas: pide un documento con títulos"] },
-      { t: "reto", titulo: "Reto de 5 minutos", texto: "Toma foto a un ticket o documento y pide un resumen." },
-
-      { t: "portada", etiqueta: "Clase 6", titulo: "Privacidad y uso responsable", sub: "10 minutos" },
-      { t: "lista", titulo: "Nunca subas", items: ["Contraseñas", "Números de tarjeta o de cuenta", "Datos de clientes: nombres, teléfonos, RFC, CURP", "Contratos o finanzas confidenciales"] },
-      { t: "idea", titulo: "Antes de subir, anonimiza", texto: "Cambia nombres por \"Cliente A\", quita cifras exactas y pregunta si tu empresa tiene una política de IA." },
-
-      { t: "portada", etiqueta: "Clase 7", titulo: "Tu primera automatización", sub: "15 minutos" },
-      { t: "pasos", titulo: "Crea tu prompt plantilla", items: ["Elige una tarea que repites cada semana", "Escribe el prompt con la fórmula de 4 partes", "Deja espacios para rellenar: [pega aquí tus notas]", "Guárdalo en las notas del celular"] },
-      { t: "reto", titulo: "Reto de 5 minutos", texto: "Guarda tu prompt plantilla y úsalo la próxima vez." },
-      { t: "cierre", titulo: "¿Y si tu tarea pesada es en Excel?", texto: "El siguiente paso es el curso IA + Excel." }
+      { t: "portada", etiqueta: "Clase muestra", titulo: "Excel + IA en 25 minutos", sub: "Tu primera fórmula y tu primer gráfico con IA" },
+      { t: "portada", etiqueta: "Clase 1", titulo: "Excel + IA en 25 minutos", sub: "25 minutos · 01_Formulas.xlsx" },
+      { t: "lista", titulo: "Cómo tener la IA en tu Excel", items: ["Copilot dentro de Excel viene con Microsoft 365 Personal, Familia o Premium, o con una cuenta de trabajo que lo incluya", "El archivo debe estar en OneDrive con el Autoguardado encendido", "Dale formato de tabla a tus datos: así la IA los entiende mejor", "¿No tienes el botón? Usa la app gratis de Copilot al lado de Excel"] },
+      { t: "formula", titulo: "Una fórmula grande sin sabértela", prompt: "Hoja Pedidos: código en la columna D desde la fila 2. Hoja Catalogo: código en A y precio en D. Dame la fórmula para traer el precio.", formula: "=BUSCARX(D2,Catalogo!A:A,Catalogo!D:D)", nota: "Revísala en 3 filas antes de arrastrarla: lee antes de usar." },
+      { t: "idea", titulo: "Un gráfico en un minuto", texto: "Pídele un resumen por categoría y un gráfico de barras. Luego revisa que los totales cuadren." },
+      { t: "reto", titulo: "Reto de 5 minutos", texto: "Pide la fórmula del precio con tus palabras y compárala con la de la clase." },
+      { t: "cierre", titulo: "Qué sigue", texto: "Principiante si casi no usas Excel; Intermedio si ya lo usas en el trabajo." }
     ]
   },
   {
-    id: "curso-2",
-    nombre: "Curso 2 · IA + Excel",
-    para: "8 clases · para grabar o presentar en vivo",
+    id: "principiante",
+    nombre: "Excel + IA Principiante",
+    para: "6 clases · unos 60 minutos",
     slides: [
-      { t: "portada", etiqueta: "Curso 2", titulo: "IA + Excel", sub: "Haz en 15 minutos lo que en Excel te toma toda la tarde" },
+      { t: "portada", etiqueta: "Principiante", titulo: "Excel + IA Principiante", sub: "Para quien casi no ha usado Excel" },
 
-      { t: "portada", etiqueta: "Clase 1", titulo: "Pedirle fórmulas a la IA", sub: "22 minutos · 01_Formulas.xlsx" },
-      { t: "idea", titulo: "El secreto: describe tus columnas", texto: "No necesitas memorizar fórmulas. Necesitas decirle a la IA en qué columna está cada dato." },
-      { t: "formula", titulo: "Traer el precio del catálogo", prompt: "Hoja Pedidos: código en la columna D desde la fila 2. Hoja Catalogo: código en A y precio en D. Dame la fórmula para F2.", formula: "=BUSCARX(D2,Catalogo!A:A,Catalogo!D:D)", nota: "Pruébala en 3 filas antes de arrastrarla. Si tu Excel no tiene BUSCARX, pide la versión con BUSCARV." },
-      { t: "formula", titulo: "Descuento con SI anidado", prompt: "10% si el total es mayor a 5,000; 5% si es mayor a 2,000; si no, 0.", formula: "=SI(G2>5000,G2*10%,SI(G2>2000,G2*5%,0))", nota: "Si tu Excel usa punto y coma, pídele la fórmula con ;" },
-      { t: "reto", titulo: "Reto de 5 minutos", texto: "Pide la fórmula del precio, pégala en F2 y arrástrala." },
+      { t: "portada", etiqueta: "Clase 1", titulo: "Conoce Excel", sub: "La pantalla, la cinta de opciones y guardar en OneDrive" },
+      { t: "lista", titulo: "Lo que vas a ver", items: ["La pantalla y la cinta de opciones", "Crear un archivo nuevo", "Guardarlo en OneDrive"] },
+      { t: "reto", titulo: "Reto de 5 minutos", texto: "Crea y guarda tu primer archivo." },
 
-      { t: "portada", etiqueta: "Clase 2", titulo: "Entender fórmulas que heredaste", sub: "20 minutos · 02_Formulas_heredadas.xlsx" },
-      { t: "pasos", titulo: "Cómo revisarlas", items: ["Copia la fórmula y pégala en ChatGPT", "Pide: \"explícamela como si se la contaras a un vendedor\"", "Pregunta: \"¿qué pasa cuando la arrastro hacia abajo?\"", "Corrige y compara el total antes y después"] },
-      { t: "formula", titulo: "El error más común: el signo $", prompt: "¿Por qué casi nadie recibe bono?", formula: "Tasas!B2  →  Tasas!$B$2", nota: "Sin $, la referencia se mueve al arrastrar. El $ es como poner un alfiler en la celda." },
-      { t: "reto", titulo: "Reto de 5 minutos", texto: "Copia la fórmula de F2 a ChatGPT y pídele que te la explique en palabras sencillas." },
+      { t: "portada", etiqueta: "Clase 2", titulo: "Hojas, filas y columnas", sub: "Ordena tu archivo" },
+      { t: "lista", titulo: "Lo que vas a ver", items: ["Crear, renombrar, mover y ocultar hojas", "Inmovilizar la primera fila para no perder los títulos"] },
+      { t: "reto", titulo: "Reto de 5 minutos", texto: "Organiza un archivo en 3 hojas." },
 
-      { t: "portada", etiqueta: "Clase 3", titulo: "Limpiar datos desordenados", sub: "28 minutos · 03_Clientes_sucios.xlsx" },
-      { t: "lista", titulo: "Lo que vas a arreglar", items: ["Nombres en MAYÚSCULAS y con espacios de más", "Teléfonos en 5 formatos distintos", "CDMX escrito de 6 maneras", "Fechas guardadas como texto", "Clientes duplicados"] },
-      { t: "formula", titulo: "Nombres limpios", prompt: "Quita espacios de más y pon cada nombre con mayúscula inicial.", formula: "=NOMPROPIO(ESPACIOS(B2))", nota: "Para correos: =MINUSC(ESPACIOS(C2))" },
-      { t: "reto", titulo: "Reto de 5 minutos", texto: "Limpia solo la columna de nombres." },
+      { t: "portada", etiqueta: "Clase 3", titulo: "Formato y tablas", sub: "Lo que la IA necesita para entender tus datos" },
+      { t: "idea", titulo: "Dale formato de tabla", texto: "Una lista con formato de tabla es más fácil de leer para ti y para la IA." },
+      { t: "reto", titulo: "Reto de 5 minutos", texto: "Convierte una lista en tabla." },
 
-      { t: "portada", etiqueta: "Clase 4", titulo: "Tablas dinámicas y gráficos", sub: "25 minutos · 04_Ventas_2026.xlsx" },
-      { t: "lista", titulo: "Las 5 preguntas del jefe", items: ["¿Cuál fue el mejor mes?", "¿Qué región vende más y cuál menos?", "¿Quiénes son los 3 mejores vendedores?", "¿Qué categoría deja más dinero?", "¿Qué producto vendió más en el Sureste?"] },
-      { t: "idea", titulo: "Qué gráfico usar", texto: "Barras para comparar. Líneas para ver una tendencia en el tiempo. Pastel solo si son 4 partes o menos." },
-      { t: "reto", titulo: "Reto de 5 minutos", texto: "Una sola tabla dinámica: ¿cuál fue el mejor mes?" },
+      { t: "portada", etiqueta: "Clase 4", titulo: "Imprimir y compartir", sub: "Sin que se corte la hoja" },
+      { t: "lista", titulo: "Lo que vas a ver", items: ["Imprimir sin que se corte", "Guardar como PDF", "Compartir por link"] },
+      { t: "reto", titulo: "Reto de 5 minutos", texto: "Guarda una hoja como PDF." },
 
-      { t: "portada", etiqueta: "Clase 5 · Bonus opcional", titulo: "La IA dentro de Excel", sub: "15 minutos" },
-      { t: "idea", titulo: "Copilot y Gemini", texto: "Son asistentes dentro de Excel y Google Sheets. Requieren suscripción y no los necesitas para este curso: con ChatGPT gratis haces lo mismo copiando y pegando." },
+      { t: "portada", etiqueta: "Clase 5", titulo: "Tu IA lista en Excel", sub: "Dónde está el botón y cómo pedirle las cosas" },
+      { t: "lista", titulo: "Lo que vas a ver", items: ["Activar Copilot y encontrar el botón", "La versión gratis al lado de Excel", "Cómo pedirle las cosas con tus palabras"] },
+      { t: "reto", titulo: "Reto de 5 minutos", texto: "Hazle una pregunta sobre tu archivo." },
 
-      { t: "portada", etiqueta: "Clase 6", titulo: "Analizar un Excel con ChatGPT", sub: "25 minutos · 05_Gastos_pyme.xlsx" },
-      { t: "pasos", titulo: "De datos a conclusiones", items: ["Sube el archivo y dale un rol: \"eres un contador\"", "Pide un resumen por categoría y por mes", "Pregunta: \"¿hay pagos duplicados?\"", "Verifica 2 números en Excel: la IA a veces suma mal"] },
-      { t: "reto", titulo: "Reto de 5 minutos", texto: "Sube el archivo y pregunta si hay pagos duplicados." },
+      { t: "portada", etiqueta: "Clase 6", titulo: "Las 4 reglas", sub: "Los 4 pilares con ejemplos de errores reales de la IA" },
+      { t: "lista", titulo: "Los 4 pilares", items: ["La IA no es mala: es una ayuda. Hace el trabajo pesado; tú decides", "Entiende lo que necesitas antes de pedirlo", "Lee antes de usar: revisa lo que te entrega", "No compartas datos personales: ni de clientes, ni contraseñas, ni cuentas"] },
+      { t: "cierre", titulo: "Lo lograste", texto: "Ya sabes moverte en Excel y pedirle ayuda a la IA. El siguiente paso es el Intermedio." }
+    ]
+  },
+  {
+    id: "intermedio",
+    nombre: "Excel + IA Intermedio",
+    para: "8 clases · unas 3 horas",
+    slides: [
+      { t: "portada", etiqueta: "Intermedio", titulo: "Excel + IA Intermedio", sub: "Para quien ya usa Excel en el trabajo" },
 
-      { t: "portada", etiqueta: "Clase 7", titulo: "Automatizar con macros", sub: "25 minutos · 06_Reporte_semanal.xlsx" },
-      { t: "pasos", titulo: "Tu macro sin programar", items: ["Guarda una copia como .xlsm", "Pídele a la IA el código con la lista de pasos", "Alt + F11 → Insertar → Módulo → pegar → F5", "Si sale un error, pega el mensaje en ChatGPT"] },
-      { t: "idea", titulo: "Seguridad", texto: "Nunca ejecutes macros de archivos que no conoces. Prueba siempre en una copia." },
-      { t: "reto", titulo: "Reto de 5 minutos", texto: "Una macro que solo ponga los encabezados en negritas con fondo azul." },
+      { t: "portada", etiqueta: "Clase 1", titulo: "Fórmulas que sí sirven", sub: "01_Formulas.xlsx" },
+      { t: "idea", titulo: "Describe tus columnas", texto: "No necesitas memorizar fórmulas. Dile a la IA en qué columna está cada dato y qué quieres que pase." },
+      { t: "formula", titulo: "Descuento con SI anidado", prompt: "10% si el total es mayor a 5,000; 5% si es mayor a 2,000; si no, 0.", formula: "=SI(G2>5000,G2*10%,SI(G2>2000,G2*5%,0))", nota: "Compruébala con un total que sepas cuánto debe dar." },
+      { t: "idea", titulo: "Sumar con varias condiciones", texto: "Con SUMAR.SI.CONJUNTO pides, por ejemplo, el total de un cliente en un mes. Pídelo con palabras y revisa el resultado con un filtro." },
 
-      { t: "portada", etiqueta: "Clase 8", titulo: "Tu dashboard de ventas", sub: "23 minutos · 04_Ventas_2026.xlsx" },
-      { t: "pasos", titulo: "De punta a punta", items: ["Indicadores arriba: ventas, número de ventas, ticket promedio", "Ventas por mes, región y categoría", "Gráfico de líneas y de barras", "Ranking de vendedores", "3 conclusiones escritas con ayuda de la IA"] },
-      { t: "reto", titulo: "Reto opcional", texto: "Arma el tuyo, o descarga 07_Dashboard_solucion.xlsx y cámbiale los datos por los tuyos." },
-      { t: "cierre", titulo: "Lo lograste", texto: "Empezaste pidiendo una fórmula y terminas con un dashboard completo." }
+      { t: "portada", etiqueta: "Clase 2", titulo: "Lee el archivo que te pasaron", sub: "02_Formulas_heredadas.xlsx" },
+      { t: "pasos", titulo: "Cómo revisarlo", items: ["Pídele a la IA que te explique qué hace cada parte", "Busca dónde están los errores", "Corrige y compara el total antes y después"] },
+
+      { t: "portada", etiqueta: "Clase 3", titulo: "Limpia tus datos", sub: "03_Clientes_sucios.xlsx" },
+      { t: "lista", titulo: "Lo que vas a arreglar", items: ["Nombres, teléfonos, fechas y montos mal escritos", "Duplicados", "Celdas vacías"] },
+
+      { t: "portada", etiqueta: "Clase 4", titulo: "Tablas dinámicas", sub: "Resúmenes que contestan las preguntas del jefe" },
+      { t: "idea", titulo: "Una pregunta, una tabla", texto: "Cada tabla dinámica contesta una pregunta: cuál fue el mejor mes, qué proveedor entrega tarde, qué producto se agota." },
+
+      { t: "portada", etiqueta: "Clase 5", titulo: "Gráficos que se entienden", sub: "Elegir el gráfico correcto y presentarlo limpio" },
+      { t: "idea", titulo: "Qué gráfico usar", texto: "Barras para comparar. Líneas para ver un cambio en el tiempo. Pastel solo si son pocas partes." },
+
+      { t: "portada", etiqueta: "Clase 6", titulo: "Alertas con color", sub: "Formato condicional" },
+      { t: "lista", titulo: "Lo que vas a marcar", items: ["Vencidos en rojo", "Duplicados", "Metas cumplidas"] },
+
+      { t: "portada", etiqueta: "Clase 7", titulo: "Manda tu reporte por correo", sub: "Excel + Outlook" },
+      { t: "lista", titulo: "Lo que vas a ver", items: ["La IA redacta el correo de tu reporte", "La IA resume las respuestas que te llegan"] },
+
+      { t: "portada", etiqueta: "Clase 8", titulo: "Proyecto: tu reporte de una hoja", sub: "De punta a punta" },
+      { t: "pasos", titulo: "Tu reporte", items: ["Limpiar los datos", "Resumirlos con una tabla dinámica", "Graficarlos", "Mandarlo por correo"] },
+      { t: "cierre", titulo: "Lo lograste", texto: "Empezaste pidiendo una fórmula y terminas con un reporte que mandas a tu jefe." }
+    ]
+  },
+  {
+    id: "avanzado",
+    nombre: "Excel + IA Avanzado (próximamente)",
+    para: "Tareas que se hacen solas y dashboards",
+    slides: [
+      { t: "portada", etiqueta: "Avanzado · próximamente", titulo: "Excel + IA Avanzado", sub: "Para quien quiere que las tareas se hagan solas y presentar dashboards" },
+      { t: "portada", etiqueta: "Clase 1", titulo: "Tareas que se hacen solas", sub: "Reglas de correo, Power Automate y Apps Script" },
+      { t: "portada", etiqueta: "Clase 2", titulo: "Macros que te escribe la IA", sub: "Y cómo revisarlas" },
+      { t: "portada", etiqueta: "Clase 3", titulo: "Correos automáticos", sub: "Reportes que se mandan solos cada semana" },
+      { t: "portada", etiqueta: "Clase 4", titulo: "Dashboards para presentar", sub: "Excel, Data Studio y Power BI Desktop" }
     ]
   }
 ];
@@ -141,41 +149,55 @@ window.PRESENTACIONES = [
   "presentacion" es el id de la presentación de arriba que tiene las diapositivas
   de sus clases. Cada clase empieza en la diapositiva "portada" cuya etiqueta
   empieza con "Clase".
+  "servicio: true"     -> no es curso con clases (la asesoría).
+  "proximamente: true" -> se muestra, pero todavía no se vende.
+  Precios vigentes: docs/temario-vigente.md (29 dic 2026).
 */
 window.CURSOS = [
   {
-    id: "ia-desde-cero",
-    nombre: "IA desde cero",
-    gancho: "Empieza a usar ChatGPT en tu trabajo con 7 clases cortas.",
-    precio: "Gratis",
-    gratis: true,
-    presentacion: "curso-1",
-    incluye: ["7 clases en video (1 h 42 min en total)", "Diapositivas de cada clase", "Un reto opcional de 5 minutos por clase", "Guía de prompts"],
+    id: "clase-muestra",
+    nombre: "Clase muestra",
+    gancho: "En 25 minutos: la IA en tu Excel, una fórmula grande sin sabértela y un gráfico en un minuto.",
+    precio: "$99",
+    presentacion: "clase-muestra",
+    incluye: ["1 clase en video de 25 minutos", "Archivo de práctica 01_Formulas.xlsx", "Diapositivas de la clase"],
+    archivos: { 1: ["01_Formulas.xlsx"] }
+  },
+  {
+    id: "principiante",
+    nombre: "Excel + IA Principiante",
+    gancho: "Para quien casi no ha usado Excel: muévete en Excel y deja tu IA lista.",
+    precio: "$399",
+    presentacion: "principiante",
+    incluye: ["6 clases en video (unos 60 minutos)", "Un reto opcional de 5 minutos por clase", "Diapositivas de cada clase", "Dudas respondidas dentro de cada clase"],
     archivos: {}
   },
   {
-    id: "ia-excel",
-    nombre: "IA + Excel",
-    gancho: "Que la IA te haga fórmulas, limpie bases, arme reportes y automatice tareas.",
-    precio: "990 MXN",
-    precioAntes: "",
-    presentacion: "curso-2",
-    incluye: ["8 clases en video (más de 3 horas)", "7 archivos de Excel para practicar", "Diapositivas y prompts de cada clase", "Dudas respondidas dentro de cada clase", "Acceso de por vida"],
-    // Archivos por número de clase (los archivos se suben a Supabase Storage en la carpeta ia-excel/).
-    archivos: {
-      1: ["01_Formulas.xlsx"], 2: ["02_Formulas_heredadas.xlsx"], 3: ["03_Clientes_sucios.xlsx"],
-      4: ["04_Ventas_2026.xlsx"], 5: ["04_Ventas_2026.xlsx"], 6: ["05_Gastos_pyme.xlsx"],
-      7: ["06_Reporte_semanal.xlsx"], 8: ["04_Ventas_2026.xlsx", "07_Dashboard_solucion.xlsx"]
-    }
+    id: "intermedio",
+    nombre: "Excel + IA Intermedio",
+    gancho: "Para quien ya usa Excel en el trabajo: fórmulas, limpieza, tablas dinámicas, gráficos y tu reporte por correo.",
+    precio: "$990",
+    presentacion: "intermedio",
+    incluye: ["8 clases en video (unas 3 horas)", "Archivos de Excel para practicar", "Diapositivas de cada clase", "Dudas respondidas dentro de cada clase", "$200 de descuento si ya compraste Principiante"],
+    archivos: { 1: ["01_Formulas.xlsx"], 2: ["02_Formulas_heredadas.xlsx"], 3: ["03_Clientes_sucios.xlsx"] }
   },
   {
-    id: "ia-excel-vivo",
-    nombre: "IA + Excel con grupo en vivo",
-    gancho: "Todo el curso IA + Excel más 4 sesiones en vivo por Zoom los sábados.",
-    precio: "1,990 MXN",
-    incluye: ["Todo lo del curso IA + Excel", "4 sesiones en vivo (sábados 19:00 a 21:00)", "Grabaciones de las sesiones en esta página", "Grupo de WhatsApp"],
-    incluyeCursos: ["ia-excel"],
-    sesiones: ["Sesión 1 · Fórmulas y dudas", "Sesión 2 · Limpieza y tablas dinámicas", "Sesión 3 · Análisis de gastos y macros", "Sesión 4 · Revisión de dashboards"],
+    id: "asesoria",
+    nombre: "Asesoría personalizada",
+    gancho: "Una sesión en vivo solo contigo, para tus dudas o tu archivo.",
+    precio: "$500 cada una",
+    servicio: true,
+    incluye: ["Sesión en vivo, uno a uno", "Para quien la pida, cuando la necesite", "$200 de descuento si ya compraste Principiante (en el Intermedio o en una asesoría, no en los dos)"],
+    archivos: {}
+  },
+  {
+    id: "avanzado",
+    nombre: "Excel + IA Avanzado",
+    gancho: "Tareas que se hacen solas y dashboards para presentar.",
+    precio: "Próximamente",
+    proximamente: true,
+    presentacion: "avanzado",
+    incluye: ["Reglas de correo, Power Automate y Apps Script", "Macros que te escribe la IA", "Dashboards en Excel, Data Studio y Power BI Desktop"],
     archivos: {}
   }
 ];

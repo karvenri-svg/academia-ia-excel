@@ -1,4 +1,4 @@
-# Cursos IA + Excel · Karla Vargas
+# Cursos Excel + IA · Karla Vargas
 
 Página de cursos con membresía. Tiene una parte pública (inicio, cursos, temario, presentación) y una zona de alumnos con inicio de sesión. Cada alumno ve solo los cursos que pagó.
 
@@ -38,7 +38,7 @@ Con una cuenta gratis de GitHub, Pages solo funciona en repositorios públicos. 
 2. Abre `supabase/schema.sql`, cambia `TU_CORREO@gmail.com` por tu correo y córrelo en **SQL Editor → New query → Run**.
 3. En **Authentication → URL Configuration**, pon en **Site URL** la dirección de tu GitHub Pages.
 4. En **Settings → API** copia la **Project URL** y la **anon public key**, y pégalas en `config.js`.
-5. En **Storage → archivos**, crea la carpeta `ia-excel` y sube ahí los 7 archivos de Excel con los mismos nombres que aparecen en `contenido.js`.
+5. En **Storage → archivos**, crea una carpeta por curso (`clase-muestra`, `intermedio`) y sube ahí los archivos de Excel con los mismos nombres que aparecen en `contenido.js`.
 6. Entra a la página con tu correo: verás **Panel** en el menú.
 
 **Correos de inicio de sesión:** Supabase manda los enlaces con un servidor de correo de prueba que tiene un límite bajo de envíos por hora. Antes del lanzamiento, configura un SMTP propio en **Authentication → Emails → SMTP Settings**. Hay servicios con plan gratuito, como Brevo.
@@ -61,4 +61,3 @@ Todo está en `contenido.js`. Puedes editarlo desde GitHub (abre el archivo → 
 ## Pendiente para una siguiente versión
 
 - Activar el curso automáticamente cuando Mercado Pago confirme el pago. Por ahora lo activas tú desde el panel.
-- Grabaciones de las sesiones en vivo: ya hay 4 lugares listos en el curso "IA + Excel con grupo en vivo". Se agregan desde *Videos*.

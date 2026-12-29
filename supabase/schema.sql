@@ -18,9 +18,10 @@ create table if not exists public.cursos (
 );
 
 insert into public.cursos (id, nombre, gratis, incluye) values
-  ('ia-desde-cero', 'IA desde cero', true,  '{}'),
-  ('ia-excel',      'IA + Excel',    false, '{}'),
-  ('ia-excel-vivo', 'IA + Excel con grupo en vivo', false, '{ia-excel}')
+  ('clase-muestra', 'Clase muestra',           false, '{}'),
+  ('principiante',  'Excel + IA Principiante', false, '{}'),
+  ('intermedio',    'Excel + IA Intermedio',   false, '{}'),
+  ('asesoria',      'Asesoría personalizada',  false, '{}')
 on conflict (id) do nothing;
 
 create table if not exists public.alumnos (
@@ -136,7 +137,7 @@ create policy "registrar visita" on public.visitas for insert to anon, authentic
 create policy "admin ve visitas" on public.visitas for select using (is_admin());
 
 -- ---------- Archivos privados (Storage) ----------
--- Sube cada archivo en una carpeta con el id del curso, por ejemplo: ia-excel/01_Formulas.xlsx
+-- Sube cada archivo en una carpeta con el id del curso, por ejemplo: intermedio/01_Formulas.xlsx
 insert into storage.buckets (id, name, public) values ('archivos', 'archivos', false)
 on conflict (id) do nothing;
 
