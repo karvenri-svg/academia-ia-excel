@@ -3,6 +3,23 @@
 Resumen del chat de planeación (30 nov – 28 dic 2026) y de lo que Karla decidió después.
 Lo más reciente va arriba. **Lo vigente está en `docs/temario-vigente.md`.**
 
+## 28 dic 2026 (noche) · dónde nos quedamos
+Hecho: página pública en GitHub Pages, Supabase conectado con permisos probados, y Karla ya entra al Panel.
+No se difunde el enlace hasta tener el video de la clase muestra.
+
+Sigue, en este orden:
+1. Karla ensaya y graba la clase muestra (guion en Drive; el archivo trae 55 pedidos cancelados: con ellos gana Bajío, sin ellos gana Centro).
+2. Servicio de correo (SMTP, por ejemplo Brevo) en Supabase antes del 4 de enero.
+3. Prueba como alumna con un correo que no sea de administradora.
+4. Subir `01_Formulas.xlsx` a Storage → archivos → `clase-muestra`.
+5. Grabar Principiante (6 clases, abre el 4 de enero).
+
+Por decidir (Karla):
+- $200 de descuento: hoy la página lo da a quien compra Principiante; el guion, a quien toma la clase muestra.
+- Presentarse como "ingeniera en sistemas" (guion) o "Técnica en Informática" (página).
+- Hora de dudas en grupo incluida en la clase muestra de $99.
+- Qué certificación tenía y de qué año.
+
 ## 29 dic 2026 · revisión de la página
 - Se agregan "¿Por qué tomar mis clases?" y la constancia de Intermedio (al entregar el proyecto de la clase 8; emitida por Karla, no oficial).
 - Se corrigen la fórmula de la portada, la hoja en celular, la tarjeta de Avanzado, el botón de asesoría y las etiquetas.
