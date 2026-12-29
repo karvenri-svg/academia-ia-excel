@@ -9,6 +9,6 @@
   La anon key es pública por diseño: la seguridad la dan las reglas de supabase/schema.sql.
 */
 window.CONFIG = {
-  SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: ""
+  SUPABASE_URL: "https://htaatjlyasdyfulxnsfh.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_GlGuSZUHRbkYCYGuyQIT1Q_rZnkKvSD"
 };

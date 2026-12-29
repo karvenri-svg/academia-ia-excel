@@ -15,7 +15,7 @@ function lecciones(c) {
   const d = deck(c.presentacion); if (!d) return [];
   const out = [];
   d.slides.forEach(s => {
-    if (s.t === 'portada' && /^Clase/.test(s.etiqueta || '')) out.push({ n: out.length + 1, titulo: s.titulo, sub: s.sub || '', slides: [s] });
+    if (s.t === 'portada' && /^Clase \d/.test(s.etiqueta || '')) out.push({ n: out.length + 1, titulo: s.titulo, sub: s.sub || '', slides: [s] });
     else if (out.length) out[out.length - 1].slides.push(s);
   });
   return out;
@@ -95,7 +95,7 @@ function supaAPI() {
     demo: false,
     session: me,
     async loginEmail(email) {
-      const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + location.pathname + '#mis-cursos' } });
+      const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + location.pathname } });
       if (error) throw error; return { directo: false };
     },
     async logout() { await sb.auth.signOut(); cache = null; },
@@ -391,5 +391,11 @@ document.addEventListener('submit', async e => {
 
 document.getElementById('yr').textContent = new Date().getFullYear();
 document.getElementById('social').innerHTML = [P.instagram && `<a href="${esc(P.instagram)}">Instagram</a>`, P.facebook && `<a href="${esc(P.facebook)}">Facebook</a>`].filter(Boolean).join(' · ');
-refresh().then(render).catch(() => render());
+// El enlace del correo regresa con los datos de la sesión (o un error) después del #.
+const VUELTA = window.HASH_INICIAL || '';
+refresh().catch(() => {}).then(() => {
+  if (/access_token=/.test(VUELTA)) history.replaceState(null, '', location.pathname + (state.user ? '#mis-cursos' : '#entrar'));
+  else if (/(^#|&)error(_code)?=/.test(VUELTA)) { history.replaceState(null, '', location.pathname + '#entrar'); toast('El enlace ya venció o ya se usó. Pide uno nuevo.'); }
+  render();
+});
 }
