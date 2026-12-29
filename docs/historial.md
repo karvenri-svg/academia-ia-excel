@@ -8,6 +8,7 @@ Lo más reciente va arriba. **Lo vigente está en `docs/temario-vigente.md`.**
 - Se corrigen la fórmula de la portada, la hoja en celular, la tarjeta de Avanzado, el botón de asesoría y las etiquetas.
 - Karla aprueba precios de lanzamiento hasta el 21 de enero de 2027: Principiante $299, Intermedio $699. Después regresan a $399 y $990. El descuento de $200 sigue igual.
 - Meta de Karla: certificarse antes del 21 de enero, que el curso valga más y revisar entonces si se está vendiendo.
+- Contacto solo por WhatsApp (el número se puede cambiar en `contenido.js`). El enlace de la página se pondrá en Facebook, con precios visibles por ahora.
 - Pendiente: plantilla real de la constancia.
 
 ## 29 dic 2026 · decisiones vigentes (temario de Drive)

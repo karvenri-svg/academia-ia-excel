@@ -21,7 +21,7 @@ window.PERFIL = {
   nombre: "Karla Vargas Bautista",
   titulo: "Técnica en Informática · Cursos de Excel e IA",
   // Escribe tu número de WhatsApp entre las comillas, por ejemplo "55 1234 5678".
-  whatsapp: "",
+  whatsapp: "56 3626 4701",
   instagram: "https://www.instagram.com/karlabautivar/",
   facebook: "https://www.facebook.com/share/1KqYZRcu8G/"
 };
