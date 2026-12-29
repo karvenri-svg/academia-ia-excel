@@ -178,7 +178,7 @@ window.CURSOS = [
     gancho: "Para quien ya usa Excel en el trabajo: fórmulas, limpieza, tablas dinámicas, gráficos y tu reporte por correo.",
     precio: "$990",
     presentacion: "intermedio",
-    incluye: ["8 clases en video (unas 3 horas)", "Archivos de Excel para practicar", "Diapositivas de cada clase", "Dudas respondidas dentro de cada clase", "$200 de descuento si ya compraste Principiante"],
+    incluye: ["8 clases en video (unas 3 horas)", "Constancia al entregar tu proyecto final", "Archivos de Excel para practicar", "Diapositivas de cada clase", "Dudas respondidas dentro de cada clase", "$200 de descuento si ya compraste Principiante"],
     archivos: { 1: ["01_Formulas.xlsx"], 2: ["02_Formulas_heredadas.xlsx"], 3: ["03_Clientes_sucios.xlsx"] }
   },
   {
@@ -201,3 +201,21 @@ window.CURSOS = [
     archivos: {}
   }
 ];
+
+/* Sección "¿Por qué tomar mis clases?" del inicio. */
+window.POR_QUE = [
+  { h: "Aprendes a revisar, no solo a copiar.", p: "La IA te da la fórmula; yo te enseño a comprobar que está bien." },
+  { h: "Ejemplos de oficina.", p: "Pedidos, entregas, proveedores e inventario, con datos inventados." },
+  { h: "Hecho para quien trabaja.", p: "Clases cortas que ves en el celular, sin tareas obligatorias." },
+  { h: "No pagas programas de más.", p: "Si no tienes Copilot dentro de Excel, usas la app gratis al lado." },
+  { h: "No te quedas con dudas.", p: "Yo te respondo dentro de cada clase." },
+  { h: "Terminas con algo que mostrar.", p: "En Intermedio haces un reporte completo y recibes tu constancia." }
+];
+
+/* Sección de la constancia. Para quitarla, borra este bloque. */
+window.CONSTANCIA = {
+  titulo: "Una constancia para tu currículum",
+  texto: "En Excel + IA Intermedio recibes tu constancia al entregar el proyecto de la clase 8: un reporte de una hoja hecho por ti.",
+  puntos: ["Lleva tu nombre, el curso, las horas y los temas", "Tiene fecha, mi firma y un folio", "Tu reporte también te sirve como muestra de lo que sabes hacer"],
+  nota: "Es una constancia emitida por mí. No es un certificado oficial ni de Microsoft."
+};

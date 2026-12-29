@@ -175,32 +175,38 @@ document.addEventListener('click', e => {
 
 /* ---------- Vistas públicas ---------- */
 function vInicio() {
-  const cards = CURSOS.map(c => `<article class="card"><h3>${esc(c.nombre)}</h3><p class="mute">${esc(c.gancho)}</p><div class="price">${esc(c.precio)}</div>
-    <ul class="tick">${c.incluye.map(x => `<li>${esc(x)}</li>`).join('')}</ul><a class="btn" style="margin-top:auto" href="#curso-${esc(c.id)}">Ver curso</a></article>`).join('');
+  const cards = CURSOS.map(c => `<article class="card${c.proximamente ? ' ancha' : ''}"><h3>${esc(c.nombre)}</h3><p class="mute">${esc(c.gancho)}</p><div class="price">${esc(c.precio)}</div>
+    <ul class="tick">${c.incluye.map(x => `<li>${esc(x)}</li>`).join('')}</ul><a class="btn" style="margin-top:auto" href="#curso-${esc(c.id)}">${c.servicio ? 'Ver asesoría' : 'Ver curso'}</a></article>`).join('');
   return `<section class="hero band"><div class="wrap">
     <div><h1>Excel con IA para gente que trabaja</h1>
       <p class="lead">Cursos grabados y cortos de Excel con inteligencia artificial. Clases que ves en el celular, retos opcionales de 5 minutos y Copilot dentro de Excel, o la app gratis al lado.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn ac" href="#curso-clase-muestra">Empieza con la clase muestra</a><a class="btn ghost" style="color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff66" href="#cursos">Ver cursos</a></div></div>
     <div class="sheet" aria-label="Ejemplo: la IA llena una hoja de Excel">
-      <div class="bar"><b style="color:#107c41">fx</b><div class="fx">=BUSCARX(D2,Catalogo!A:A,Catalogo!D:D)</div></div>
+      <div class="bar"><b style="color:#107c41">fx</b><div class="fx">=BUSCARX(B2,Catalogo!A:A,Catalogo!D:D)</div></div>
       <div class="grid">
         <div class="h"></div><div class="h">A</div><div class="h">B</div><div class="h">C</div><div class="h">D</div>
-        <div class="h">1</div><div><b>Cliente</b></div><div><b>Código</b></div><div><b>Cantidad</b></div><div><b>Precio</b></div>
+        <div class="h">1</div><div><b>Cliente</b></div><div><b>Código</b></div><div><b>Cant.</b></div><div><b>Precio</b></div>
         <div class="h">2</div><div>Notaría 23</div><div>T-203</div><div>2</div><div class="on ai">$3,150.00</div>
         <div class="h">3</div><div>Estética Glamour</div><div>P-101</div><div>5</div><div class="ai">$780.00</div>
         <div class="h">4</div><div>Colegio Luna</div><div>L-302</div><div>12</div><div class="ai">$130.00</div>
         <div class="h">5</div><div>Taller Reyes</div><div>M-401</div><div>1</div><div class="ai">$4,200.00</div>
       </div>
-      <div class="ask"><b>Prompt</b><span>“El código está en la columna D y el catálogo en otra hoja. Dame la fórmula para traer el precio.”</span></div>
+      <div class="ask"><b>Prompt</b><span>“El código está en la columna B y el catálogo en otra hoja. Dame la fórmula para traer el precio.”</span></div>
     </div></div></section>
   <section class="band" id="cursos"><div class="wrap"><h2>Cursos</h2><p class="mute" style="margin-top:8px">Empieza con la clase muestra. Si ya compraste Principiante, tienes $200 de descuento en el Intermedio o en una asesoría.</p><div class="cards">${cards}</div></div></section>
   <section class="band green"><div class="wrap split">
-    <div><h2>Pensado para gente que trabaja</h2><ul class="tick" style="margin-top:20px">
-      <li>Sin tareas obligatorias: cada clase deja un reto opcional de 5 minutos</li><li>Clases cortas que puedes ver en el celular</li>
-      <li>Solo necesitas Excel: con Copilot dentro o con la app gratis al lado</li><li>Ejemplos de oficina con datos inventados: pedidos, entregas, proveedores e inventario</li><li>Tus dudas se responden dentro de cada clase</li></ul></div>
+    <div><h2>¿Por qué tomar mis clases?</h2><ul class="tick" style="margin-top:20px">
+      ${(window.POR_QUE || []).map(x => `<li><b>${esc(x.h)}</b> ${esc(x.p)}</li>`).join('')}</ul></div>
     <div><h2>Cómo inscribirte</h2><ol class="steps"><li>Escríbeme por Facebook o WhatsApp</li><li>Te mando el link de pago de Mercado Pago o los datos para transferencia</li><li>Activo tu curso con tu correo</li><li>Entras aquí con tu correo y empiezas cuando quieras</li></ol></div>
   </div></section>
-  <section class="band"><div class="wrap split">
+  ${window.CONSTANCIA ? `<section class="band"><div class="wrap split" style="align-items:center">
+    <div><h2>${esc(CONSTANCIA.titulo)}</h2><p style="margin-top:14px">${esc(CONSTANCIA.texto)}</p>
+      <ul class="tick" style="margin-top:20px">${CONSTANCIA.puntos.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <p class="mute small" style="margin-top:16px">${esc(CONSTANCIA.nota)}</p></div>
+    <div class="const" role="img" aria-label="Ejemplo de la constancia"><span class="kb">KB</span><p>Constancia de</p><b class="f">Excel + IA Intermedio</b><p>para</p><span class="nom">Tu nombre aquí</span>
+      <p>8 clases · unas 3 horas · proyecto final entregado</p><div class="pie"><span>${esc(P.nombre || '')}</span><span>Fecha y folio</span></div><small>Ejemplo</small></div>
+  </div></section>` : ''}
+  <section class="band${window.CONSTANCIA ? ' green' : ''}"><div class="wrap split">
     <div><h2>Quién soy</h2><p style="margin-top:14px">Soy ${esc(P.nombre || 'Karla Vargas Bautista')}. Desde 2024 doy cursos de Excel en línea a estudiantes y profesionistas. Ahora sumo la inteligencia artificial para que hagas en minutos lo que antes te tomaba horas.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px">${contacto('Hola Karla, quiero información de los cursos')}<a class="btn ghost" href="#presentacion">Ver presentación</a></div></div>
     <div class="card"><h3>¿Ya eres alumna o alumno?</h3><p class="mute">Entra con el correo con el que te inscribiste para ver tus clases, archivos y dudas.</p><a class="btn" href="#entrar">Entrar a mis cursos</a></div>

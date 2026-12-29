@@ -3,6 +3,11 @@
 Resumen del chat de planeación (30 nov – 28 dic 2026) y de lo que Karla decidió después.
 Lo más reciente va arriba. **Lo vigente está en `docs/temario-vigente.md`.**
 
+## 29 dic 2026 · revisión de la página
+- Se agregan "¿Por qué tomar mis clases?" y la constancia de Intermedio (al entregar el proyecto de la clase 8; emitida por Karla, no oficial).
+- Se corrigen la fórmula de la portada, la hoja en celular, la tarjeta de Avanzado, el botón de asesoría y las etiquetas.
+- Pendiente: plantilla real de la constancia y decidir si hay precios de lanzamiento.
+
 ## 29 dic 2026 · decisiones vigentes (temario de Drive)
 - Lanzamiento desde el 4 de enero de 2027 (Principiante 4 ene, Intermedio 7 ene).
 - Todo grabado; sin grupo en vivo. Asesoría personalizada 1:1 a $500.
