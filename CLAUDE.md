@@ -41,9 +41,10 @@ El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karl
 
 - Vista previa privada en Claude: https://claude.ai/artifact/52guTe8XQkZkM6s857PwUV (slug `20a0e3f2-2ad5-48de-a4b3-a6e61704d1e2`). A Karla le gusta cómo se ve: mantener el diseño.
 - Publicar: GitHub Pages (Settings → Pages → main → /root) → https://karvenri-svg.github.io/academia-ia-excel/
-- **Pendiente en la página** (todavía tiene datos viejos):
-  1. Cambiar cursos y precios en `contenido.js` a lo vigente: Clase muestra $99, Principiante $399, Intermedio $990, Asesoría personalizada $500. Quitar el producto "con grupo en vivo".
-  2. Cambiar nombres de cursos a Principiante / Intermedio / Avanzado y las diapositivas al temario vigente.
+- **Hecho (28 dic 2026):** la página ya tiene los cursos, precios y temario vigentes (Clase muestra, Principiante, Intermedio, Asesoría, Avanzado próximamente).
+- **Pendiente en la página:**
+  1. Que Karla la revise y diga qué perfeccionar (diseño, textos, fotos).
+  2. Archivos de Intermedio 4 a 8 (tabla dinámica y proyecto) cuando estén hechos.
   3. Conectar Supabase (README, sección 3) cuando Karla cree la cuenta.
 - El repo es **público**: aquí no van videos, archivos de pago, datos de alumnos ni datos personales de Karla. Eso vive en Supabase y Drive.
 
