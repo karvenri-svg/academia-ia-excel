@@ -176,9 +176,14 @@ document.addEventListener('click', e => {
 });
 
 /* ---------- Vistas públicas ---------- */
+const etiquetaFecha = c => {
+  if (!c.abre) return '';
+  const d = new Date(c.abre[0], c.abre[1] - 1, c.abre[2]);
+  return `<p class="pill ac">${new Date() < d ? 'Abre el ' + d.toLocaleDateString('es-MX', { day: 'numeric', month: 'long' }) : 'Ya disponible'}</p>`;
+};
 const notaPrecio = c => c.precioNormal && window.LANZAMIENTO && LANZAMIENTO.activo ? `<p class="small mute">${esc(LANZAMIENTO.texto)}. Después, ${esc(c.precioNormal)}.</p>` : '';
 function vInicio() {
-  const cards = CURSOS.map(c => `<article class="card${c.proximamente ? ' ancha' : ''}"><h3>${esc(c.nombre)}</h3><p class="mute">${esc(c.gancho)}</p><div class="price">${esc(c.precio)}</div>${notaPrecio(c)}
+  const cards = CURSOS.map(c => `<article class="card${c.proximamente ? ' ancha' : ''}">${etiquetaFecha(c)}<h3>${esc(c.nombre)}</h3><p class="mute">${esc(c.gancho)}</p><div class="price">${esc(c.precio)}</div>${notaPrecio(c)}
     <ul class="tick">${c.incluye.map(x => `<li>${esc(x)}</li>`).join('')}</ul><a class="btn" style="margin-top:auto" href="#curso-${esc(c.id)}">${c.servicio ? 'Ver asesoría' : 'Ver curso'}</a></article>`).join('');
   return `<section class="hero band"><div class="wrap">
     <div><h1>Excel con IA para gente que trabaja</h1>
@@ -200,7 +205,7 @@ function vInicio() {
   <section class="band green"><div class="wrap split">
     <div><h2>¿Por qué tomar mis clases?</h2><ul class="tick" style="margin-top:20px">
       ${(window.POR_QUE || []).map(x => `<li><b>${esc(x.h)}</b> ${esc(x.p)}</li>`).join('')}</ul></div>
-    <div><h2>Cómo inscribirte</h2><ol class="steps"><li>Escríbeme por WhatsApp</li><li>Te mando el link de pago de Mercado Pago o los datos para transferencia</li><li>Activo tu curso con tu correo</li><li>Entras aquí con tu correo y empiezas cuando quieras</li></ol></div>
+    <div><h2>Cómo inscribirte</h2><ol class="steps"><li>Escríbeme por WhatsApp</li><li>Te mando el link de pago de Mercado Pago o los datos para transferencia</li><li>Activo tu curso con tu correo</li><li>Desde el día que abre tu curso, entras aquí con tu correo y avanzas a tu ritmo</li></ol></div>
   </div></section>
   ${window.CONSTANCIA ? `<section class="band"><div class="wrap split" style="align-items:center">
     <div><h2>${esc(CONSTANCIA.titulo)}</h2><p style="margin-top:14px">${esc(CONSTANCIA.texto)}</p>
@@ -219,7 +224,7 @@ function vCurso(c) {
   const ls = lecciones(c);
   const acc = state.access.has(c.id);
   return `<section class="band green"><div class="wrap split">
-    <div><p class="pill">${c.servicio ? 'Asesoría' : c.proximamente ? 'Próximamente' : 'Curso'}</p><h1 style="margin-top:12px">${esc(c.nombre)}</h1><p style="margin:14px 0 20px;font-size:18px">${esc(c.gancho)}</p>
+    <div><p class="pill">${c.servicio ? 'Asesoría' : c.proximamente ? 'Próximamente' : 'Curso'}</p>${etiquetaFecha(c).replace('<p class="', '<p style="margin-top:8px" class="')}<h1 style="margin-top:12px">${esc(c.nombre)}</h1><p style="margin:14px 0 20px;font-size:18px">${esc(c.gancho)}</p>
       <div class="price">${esc(c.precio)}</div>${notaPrecio(c)}<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px">
       ${acc && !c.servicio ? `<a class="btn" href="#c-${esc(c.id)}-1">Ir a mi curso</a>` : c.proximamente ? contacto('Hola Karla, avísame cuando salga ' + c.nombre) : c.servicio ? contacto('Hola Karla, quiero una asesoría personalizada') : contacto('Hola Karla, quiero inscribirme a ' + c.nombre)}</div></div>
     <div class="card"><h3>Incluye</h3><ul class="tick">${c.incluye.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div></section>

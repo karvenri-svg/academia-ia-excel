@@ -160,6 +160,7 @@ window.PRESENTACIONES = [
   de sus clases. Cada clase empieza en la diapositiva "portada" cuya etiqueta
   empieza con "Clase".
   "servicio: true"     -> no es curso con clases (la asesoría).
+  "abre: [año, mes, día]" -> muestra "Abre el ..." y desde ese día dice "Ya disponible".
   "proximamente: true" -> se muestra, pero todavía no se vende.
   Precios vigentes: docs/temario-vigente.md (29 dic 2026).
 */
@@ -167,6 +168,7 @@ window.CURSOS = [
   {
     id: "clase-muestra",
     nombre: "Clase muestra",
+    abre: [2027, 1, 4],
     gancho: "En 25 minutos: la IA en tu Excel, una fórmula grande sin sabértela y un gráfico en un minuto.",
     precio: "$99",
     presentacion: "clase-muestra",
@@ -176,6 +178,7 @@ window.CURSOS = [
   {
     id: "principiante",
     nombre: "Excel + IA Principiante",
+    abre: [2027, 1, 4],
     gancho: "Para quien casi no ha usado Excel: muévete en Excel y deja tu IA lista.",
     precio: precioLz("$299", "$399"),
     precioNormal: "$399",
@@ -186,6 +189,7 @@ window.CURSOS = [
   {
     id: "intermedio",
     nombre: "Excel + IA Intermedio",
+    abre: [2027, 1, 7],
     gancho: "Para quien ya usa Excel en el trabajo: fórmulas, limpieza, tablas dinámicas, gráficos y tu reporte por correo.",
     precio: precioLz("$699", "$990"),
     precioNormal: "$990",
