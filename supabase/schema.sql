@@ -136,6 +136,16 @@ create policy "registrar visita" on public.visitas for insert to anon, authentic
   with check (email is null or lower(email) = mi_email());
 create policy "admin ve visitas" on public.visitas for select using (is_admin());
 
+-- ---------- Permisos de la página ----------
+-- Los proyectos nuevos de Supabase no los dan solos. Las reglas de arriba (RLS)
+-- siguen decidiendo qué ve cada quien. La tabla admins se queda sin permisos.
+grant usage on schema public to anon, authenticated;
+grant select on public.cursos to anon, authenticated;
+grant insert on public.visitas to anon, authenticated;
+grant select on public.visitas to authenticated;
+grant select, insert, update on public.alumnos to authenticated;
+grant select, insert, update, delete on public.inscripciones, public.videos, public.progreso, public.dudas to authenticated;
+
 -- ---------- Archivos privados (Storage) ----------
 -- Sube cada archivo en una carpeta con el id del curso, por ejemplo: intermedio/01_Formulas.xlsx
 insert into storage.buckets (id, name, public) values ('archivos', 'archivos', false)

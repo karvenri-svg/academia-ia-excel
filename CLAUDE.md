@@ -46,7 +46,8 @@ El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karl
 - **Pendiente en la página:**
   1. Que Karla la revise y diga qué perfeccionar (diseño, textos, fotos).
   2. Archivos de Intermedio 4 a 8 (tabla dinámica y proyecto) cuando estén hechos.
-  3. Conectar Supabase (README, sección 3) cuando Karla cree la cuenta.
+  3. Supabase ya está conectado (29 dic 2026). Falta: probar la entrada con correo real, SMTP propio antes del 4 de enero, y subir videos y archivos.
+     Los correos de administradoras están solo en Supabase (tabla `admins`), no en este repo.
 - El repo es **público**: aquí no van videos, archivos de pago, datos de alumnos ni datos personales de Karla. Eso vive en Supabase y Drive.
 
 ## Reglas
