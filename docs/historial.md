@@ -6,7 +6,9 @@ Lo más reciente va arriba. **Lo vigente está en `docs/temario-vigente.md`.**
 ## 29 dic 2026 · revisión de la página
 - Se agregan "¿Por qué tomar mis clases?" y la constancia de Intermedio (al entregar el proyecto de la clase 8; emitida por Karla, no oficial).
 - Se corrigen la fórmula de la portada, la hoja en celular, la tarjeta de Avanzado, el botón de asesoría y las etiquetas.
-- Pendiente: plantilla real de la constancia y decidir si hay precios de lanzamiento.
+- Karla aprueba precios de lanzamiento hasta el 21 de enero de 2027: Principiante $299, Intermedio $699. Después regresan a $399 y $990. El descuento de $200 sigue igual.
+- Meta de Karla: certificarse antes del 21 de enero, que el curso valga más y revisar entonces si se está vendiendo.
+- Pendiente: plantilla real de la constancia.
 
 ## 29 dic 2026 · decisiones vigentes (temario de Drive)
 - Lanzamiento desde el 4 de enero de 2027 (Principiante 4 ene, Intermedio 7 ene).

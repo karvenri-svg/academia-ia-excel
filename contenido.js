@@ -26,6 +26,16 @@ window.PERFIL = {
   facebook: "https://www.facebook.com/share/1KqYZRcu8G/"
 };
 
+/*
+  PRECIOS DE LANZAMIENTO
+  Se muestran hasta el último día indicado (año, mes, día). Después la página
+  regresa sola al precio normal.
+*/
+window.LANZAMIENTO = { hasta: [2027, 1, 21], texto: "Precio de lanzamiento hasta el 21 de enero" };
+const [lzA, lzM, lzD] = window.LANZAMIENTO.hasta;
+window.LANZAMIENTO.activo = new Date() < new Date(lzA, lzM - 1, lzD + 1);
+const precioLz = (lanzamiento, normal) => window.LANZAMIENTO.activo ? lanzamiento : normal;
+
 window.PRESENTACIONES = [
   {
     id: "portafolio",
@@ -37,8 +47,8 @@ window.PRESENTACIONES = [
       { t: "lista", titulo: "Cómo enseño", items: ["Clases grabadas y cortas que puedes ver en el celular", "Sin tareas obligatorias: cada clase deja un reto opcional de 5 minutos", "Usamos Copilot dentro de Excel, o la app gratis al lado, para que no te cueste más", "Ejemplos de oficina con datos inventados: pedidos, entregas, proveedores e inventario"] },
       { t: "tarjetas", titulo: "Cursos", items: [
         { h: "Clase muestra", p: "25 minutos: cómo tener la IA en tu Excel, una fórmula grande sin sabértela y un gráfico en un minuto.", precio: "$99" },
-        { h: "Principiante", p: "6 clases (unos 60 min) para quien casi no ha usado Excel.", precio: "$399" },
-        { h: "Intermedio", p: "8 clases (unas 3 h) para quien ya usa Excel en el trabajo. El curso fuerte.", precio: "$990" },
+        { h: "Principiante", p: "6 clases (unos 60 min) para quien casi no ha usado Excel.", precio: precioLz("$299", "$399") },
+        { h: "Intermedio", p: "8 clases (unas 3 h) para quien ya usa Excel en el trabajo. El curso fuerte.", precio: precioLz("$699", "$990") },
         { h: "Asesoría personalizada", p: "Una sesión en vivo solo contigo, para tus dudas o tu archivo.", precio: "$500" }
       ] },
       { t: "idea", titulo: "$200 de descuento", texto: "Si ya compraste Principiante, tienes $200 de descuento en el Intermedio o en una asesoría (en uno de los dos)." },
@@ -167,7 +177,8 @@ window.CURSOS = [
     id: "principiante",
     nombre: "Excel + IA Principiante",
     gancho: "Para quien casi no ha usado Excel: muévete en Excel y deja tu IA lista.",
-    precio: "$399",
+    precio: precioLz("$299", "$399"),
+    precioNormal: "$399",
     presentacion: "principiante",
     incluye: ["6 clases en video (unos 60 minutos)", "Un reto opcional de 5 minutos por clase", "Diapositivas de cada clase", "Dudas respondidas dentro de cada clase"],
     archivos: {}
@@ -176,7 +187,8 @@ window.CURSOS = [
     id: "intermedio",
     nombre: "Excel + IA Intermedio",
     gancho: "Para quien ya usa Excel en el trabajo: fórmulas, limpieza, tablas dinámicas, gráficos y tu reporte por correo.",
-    precio: "$990",
+    precio: precioLz("$699", "$990"),
+    precioNormal: "$990",
     presentacion: "intermedio",
     incluye: ["8 clases en video (unas 3 horas)", "Constancia al entregar tu proyecto final", "Archivos de Excel para practicar", "Diapositivas de cada clase", "Dudas respondidas dentro de cada clase", "$200 de descuento si ya compraste Principiante"],
     archivos: { 1: ["01_Formulas.xlsx"], 2: ["02_Formulas_heredadas.xlsx"], 3: ["03_Clientes_sucios.xlsx"] }
