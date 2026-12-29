@@ -128,13 +128,15 @@ function supaAPI() {
 }
 
 const API = (C.SUPABASE_URL && C.SUPABASE_ANON_KEY && window.supabase) ? supaAPI() : demoAPI();
-if (API.demo) document.getElementById('demo').hidden = false;
+// En la dirección pública, sin Supabase, no se muestran las cuentas de prueba.
+const SIN_ALUMNOS = API.demo && location.hostname.endsWith('.github.io');
+if (API.demo && !SIN_ALUMNOS) document.getElementById('demo').hidden = false;
 
 /* ---------- Piezas comunes ---------- */
 const waNum = String(P.whatsapp || '').replace(/\D/g, '');
 const contacto = (txt) => waNum
   ? `<a class="btn ac" href="https://wa.me/52${waNum}?text=${encodeURIComponent(txt)}">Escríbeme por WhatsApp</a> <span class="mute small">WhatsApp: ${esc(P.whatsapp)}</span>`
-  : `<a class="btn ac" href="${esc(P.facebook || '#')}">Escríbeme por Facebook</a>`;
+  : `<span class="btn ac" style="cursor:default">Escríbeme por WhatsApp</span> <span class="mute small">Falta el número en contenido.js</span>`;
 
 function slideHTML(s) {
   const tag = s.etiqueta ? `<span class="tag">${esc(s.etiqueta)}</span>` : '';
@@ -198,7 +200,7 @@ function vInicio() {
   <section class="band green"><div class="wrap split">
     <div><h2>¿Por qué tomar mis clases?</h2><ul class="tick" style="margin-top:20px">
       ${(window.POR_QUE || []).map(x => `<li><b>${esc(x.h)}</b> ${esc(x.p)}</li>`).join('')}</ul></div>
-    <div><h2>Cómo inscribirte</h2><ol class="steps"><li>Escríbeme por Facebook o WhatsApp</li><li>Te mando el link de pago de Mercado Pago o los datos para transferencia</li><li>Activo tu curso con tu correo</li><li>Entras aquí con tu correo y empiezas cuando quieras</li></ol></div>
+    <div><h2>Cómo inscribirte</h2><ol class="steps"><li>Escríbeme por WhatsApp</li><li>Te mando el link de pago de Mercado Pago o los datos para transferencia</li><li>Activo tu curso con tu correo</li><li>Entras aquí con tu correo y empiezas cuando quieras</li></ol></div>
   </div></section>
   ${window.CONSTANCIA ? `<section class="band"><div class="wrap split" style="align-items:center">
     <div><h2>${esc(CONSTANCIA.titulo)}</h2><p style="margin-top:14px">${esc(CONSTANCIA.texto)}</p>
@@ -233,6 +235,7 @@ function vPresentacion() {
 
 /* ---------- Acceso ---------- */
 function vEntrar() {
+  if (SIN_ALUMNOS) return `<section class="band"><div class="box"><h2>Zona de alumnos</h2><p>Estoy preparando el acceso. Si ya te inscribiste o quieres inscribirte, escríbeme.</p>${contacto('Hola Karla, quiero entrar a mis cursos')}</div></section>`;
   if (state.user) return `<section class="band"><div class="box"><h2>Ya entraste</h2><p>Hola, ${esc(state.user.nombre)}.</p><a class="btn" href="#mis-cursos">Ir a mis cursos</a><button class="ghost" id="salir">Salir</button></div></section>`;
   return `<section class="band"><form class="box" id="login"><h2>Entrar a mis cursos</h2>
     <p class="mute">${API.demo ? 'Prueba la página como alumna o como administradora.' : 'Escribe tu correo y te mandamos un enlace para entrar. No necesitas contraseña.'}</p>

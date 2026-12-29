@@ -40,7 +40,7 @@ window.PRESENTACIONES = [
   {
     id: "portafolio",
     nombre: "Portafolio y cursos",
-    para: "Para mandar a clientes por WhatsApp o Facebook",
+    para: "Para mandar a clientes por WhatsApp",
     slides: [
       { t: "portada", etiqueta: "Excel + IA 2027", titulo: "Excel con IA para gente que trabaja", sub: "Cursos grabados, cortos y a tu ritmo" },
       { t: "idea", titulo: "Quién soy", texto: "Soy Karla Vargas Bautista. Desde 2024 doy cursos de Excel en línea a estudiantes y profesionistas. Ahora sumo la inteligencia artificial para que hagas en minutos lo que antes te tomaba horas." },
@@ -53,7 +53,7 @@ window.PRESENTACIONES = [
       ] },
       { t: "idea", titulo: "$200 de descuento", texto: "Si ya compraste Principiante, tienes $200 de descuento en el Intermedio o en una asesoría (en uno de los dos)." },
       { t: "lista", titulo: "Los 4 pilares", items: ["La IA no es mala: es una ayuda", "Entiende lo que necesitas antes de pedirlo", "Lee antes de usar, también el archivo que te pasan", "No compartas datos personales"] },
-      { t: "pasos", titulo: "Cómo inscribirte", items: ["Mándame mensaje por Facebook o WhatsApp", "Te envío el link de pago de Mercado Pago o los datos para transferencia", "Activo tu curso con tu correo", "Entras a esta página y empiezas cuando quieras"] },
+      { t: "pasos", titulo: "Cómo inscribirte", items: ["Mándame mensaje por WhatsApp", "Te envío el link de pago de Mercado Pago o los datos para transferencia", "Activo tu curso con tu correo", "Entras a esta página y empiezas cuando quieras"] },
       { t: "cierre", titulo: "¿Empezamos?", texto: "Escríbeme y empieza con la clase muestra." }
     ]
   },
