@@ -5,8 +5,8 @@ Este repo es la **página de cursos** (membresía) y la **memoria del proyecto d
 El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karlabauv`.
 
 ## Qué manda (fuente única)
-1. **Drive · "1. Temario Excel + IA 2027 (vigente)"** — ID `1mpTYFeKh1P7wKQMmrIAUbe4pq-RAKUnc6xxZERu6Z8Y`
-   (actualizado 29 dic 2026). Copia en `docs/temario-vigente.md`.
+1. **Drive · "1. Temario Excel + IA 2027 (vigente)"** — ID `1cU_dh6g0Wr0k_XcPB90P1f9y-bJk-izHXgkE_DhvsG0`
+   (actualizado 29 dic 2026, noche). Copia en `docs/temario-vigente.md`.
 2. Este archivo y `docs/`.
 3. Si algo de un chat viejo, de claude.ai o de otro repo choca con el temario vigente, **manda el temario**.
 
@@ -16,7 +16,7 @@ El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karl
 - Precios viejos: 390, 790, 1,390, 1,690, 1,990.
 
 ## Lo vigente (29 dic 2026)
-- **Lanzamiento desde el 4 de enero de 2027.** Clase muestra el 4 de enero; Principiante el 11 de enero; Intermedio el 7 de enero (se termina de grabar el 6).
+- **Lanzamiento desde el 4 de enero de 2027.** Clase muestra el 4 de enero; Principiante el 11 de enero; **Intermedio el 18 de enero** (Karla graba solo los domingos; el Intermedio se termina de grabar el domingo 17).
 - **Todo es grabado.** En vivo solo hay dos cosas: la asesoría personalizada y una hora de dudas en grupo incluida en la clase muestra (fecha por confirmar).
 - **Niveles:** Principiante (6 clases, ~60 min) · Intermedio (8 clases, ~3 h, el curso fuerte) · Intermedio con Google (feb–mar) · Avanzado (próximamente).
 - **Precios:** Clase muestra $99 · Principiante $399 · Intermedio $990 · Asesoría personalizada $500 cada una.
@@ -61,7 +61,7 @@ El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karl
 | Qué | Dónde |
 |---|---|
 | Drive · Cursos Excel + IA 2027 (carpeta) | 1wUTjpEj_QFP1flAeyX_r4nZEyildaRDk |
-| Drive · Temario vigente | 1mpTYFeKh1P7wKQMmrIAUbe4pq-RAKUnc6xxZERu6Z8Y |
+| Drive · Temario vigente | 1cU_dh6g0Wr0k_XcPB90P1f9y-bJk-izHXgkE_DhvsG0 |
 | Drive · Material por nivel (logística) | 1uH0H36l4SjAkZJW82jveR8mVGZhh9tw0 |
 | Drive · Archivos de práctica (01, 02, 03) | 1nTXGtHtu_BYbRMj3NjeEYzri1TSsg9rr |
 | Drive · Carpeta de cursos anteriores ("EXCEL") | 1votK3_bPBRFKTjT3wPRDtT0ukl8pTs-Q |

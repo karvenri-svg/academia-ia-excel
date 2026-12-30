@@ -20,7 +20,12 @@ Decidido por Karla después:
 - La clase muestra de $99 incluye una hora de dudas en grupo (falta fecha).
 - Certificación anterior: cree que era de Microsoft Excel 2010. Confirmar antes de mencionarla.
 - Estudia hasta el sábado y graba la clase muestra el domingo 3 de enero.
-- Principiante se mueve al 11 de enero; la clase muestra abre el 4. Falta decidir si Intermedio (7 de enero) también se mueve.
+- Principiante se mueve al 11 de enero; la clase muestra abre el 4. Intermedio se movió al 18 de enero (ver arriba).
+
+## 29 dic 2026 (noche) · grabaciones en domingo
+- Karla graba solo los domingos (redes y clases): dom 3 ene clase muestra + Principiante 1–6 · dom 10 Intermedio 1–5 · dom 17 Intermedio 6–8.
+- **Intermedio se mueve al lunes 18 de enero** (decisión de Karla). Principiante sigue el 11 de enero.
+- Temario de Drive rehecho con estas fechas (nuevo ID 1cU_dh6g0Wr0k_XcPB90P1f9y-bJk-izHXgkE_DhvsG0; el anterior se fue a la papelera).
 
 ## 29 dic 2026 · revisión de la página
 - Se agregan "¿Por qué tomar mis clases?" y la constancia de Intermedio (al entregar el proyecto de la clase 8; emitida por Karla, no oficial).
