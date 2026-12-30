@@ -31,7 +31,7 @@ window.PERFIL = {
   Se muestran hasta el último día indicado (año, mes, día). Después la página
   regresa sola al precio normal.
 */
-window.LANZAMIENTO = { hasta: [2027, 1, 21], texto: "Precio de lanzamiento hasta el 21 de enero" };
+window.LANZAMIENTO = { hasta: [2027, 1, 31], texto: "Precio de lanzamiento hasta el 31 de enero" };
 const [lzA, lzM, lzD] = window.LANZAMIENTO.hasta;
 window.LANZAMIENTO.activo = new Date() < new Date(lzA, lzM - 1, lzD + 1);
 const precioLz = (lanzamiento, normal) => window.LANZAMIENTO.activo ? lanzamiento : normal;
@@ -189,7 +189,7 @@ window.CURSOS = [
   {
     id: "intermedio",
     nombre: "Excel + IA Intermedio",
-    abre: [2027, 1, 7],
+    abre: [2027, 1, 18],
     gancho: "Para quien ya usa Excel en el trabajo: fórmulas, limpieza, tablas dinámicas, gráficos y tu reporte por correo.",
     precio: precioLz("$699", "$990"),
     precioNormal: "$990",
