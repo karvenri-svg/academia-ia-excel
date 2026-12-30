@@ -178,7 +178,7 @@ window.CURSOS = [
   {
     id: "principiante",
     nombre: "Excel + IA Principiante",
-    abre: [2027, 1, 4],
+    abre: [2027, 1, 11],
     gancho: "Para quien casi no ha usado Excel: muévete en Excel y deja tu IA lista.",
     precio: precioLz("$299", "$399"),
     precioNormal: "$399",

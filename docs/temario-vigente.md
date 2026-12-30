@@ -12,7 +12,7 @@ Si cambias el temario, cámbialo primero en Drive y luego actualiza esta copia.
 ## Niveles y fechas
 | Nivel | Para quién | Herramientas | Lanzamiento |
 |---|---|---|---|
-| Principiante (6 clases, unos 60 min) | Quien casi no ha usado Excel | Excel + Copilot | 4 de enero |
+| Principiante (6 clases, unos 60 min) | Quien casi no ha usado Excel | Excel + Copilot | 11 de enero (la clase muestra, el 4) |
 | Intermedio (8 clases, unas 3 h) · el curso fuerte | Quien ya usa Excel en el trabajo | Excel + Copilot + Outlook | 7 de enero (se termina de grabar el 6) |
 | Intermedio con Google | Quien trabaja con Google | Google Sheets + Gemini + Gmail | Febrero o marzo |
 | Avanzado | Quien quiere que las tareas se hagan solas y presentar dashboards | Macros, Power Automate, Apps Script, Power BI, Data Studio | Próximamente |

@@ -12,14 +12,15 @@ Sigue, en este orden:
 2. Servicio de correo (SMTP, por ejemplo Brevo) en Supabase antes del 4 de enero.
 3. Prueba como alumna con un correo que no sea de administradora.
 4. Subir `01_Formulas.xlsx` a Storage → archivos → `clase-muestra`.
-5. Grabar Principiante (6 clases, abre el 4 de enero).
+5. Grabar Principiante (6 clases, abre el 11 de enero).
 
 Decidido por Karla después:
 - Los $200 de descuento son para quien compra Principiante (no por tomar la clase muestra).
 - Se presenta como ingeniera en sistemas computacionales y técnica en informática, empezando en el mundo de los datos.
 - La clase muestra de $99 incluye una hora de dudas en grupo (falta fecha).
 - Certificación anterior: cree que era de Microsoft Excel 2010. Confirmar antes de mencionarla.
-- Estudia hasta el sábado y graba el domingo 3 de enero.
+- Estudia hasta el sábado y graba la clase muestra el domingo 3 de enero.
+- Principiante se mueve al 11 de enero; la clase muestra abre el 4. Falta decidir si Intermedio (7 de enero) también se mueve.
 
 ## 29 dic 2026 · revisión de la página
 - Se agregan "¿Por qué tomar mis clases?" y la constancia de Intermedio (al entregar el proyecto de la clase 8; emitida por Karla, no oficial).
