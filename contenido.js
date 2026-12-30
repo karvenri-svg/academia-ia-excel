@@ -19,7 +19,7 @@
 
 window.PERFIL = {
   nombre: "Karla Vargas Bautista",
-  titulo: "Técnica en Informática · Cursos de Excel e IA",
+  titulo: "Ingeniera en Sistemas Computacionales y Técnica en Informática",
   // Escribe tu número de WhatsApp entre las comillas, por ejemplo "55 1234 5678".
   whatsapp: "56 3626 4701",
   instagram: "https://www.instagram.com/karlabautivar/",
@@ -43,7 +43,7 @@ window.PRESENTACIONES = [
     para: "Para mandar a clientes por WhatsApp",
     slides: [
       { t: "portada", etiqueta: "Excel + IA 2027", titulo: "Excel con IA para gente que trabaja", sub: "Cursos grabados, cortos y a tu ritmo" },
-      { t: "idea", titulo: "Quién soy", texto: "Soy Karla Vargas Bautista. Desde 2024 doy cursos de Excel en línea a estudiantes y profesionistas. Ahora sumo la inteligencia artificial para que hagas en minutos lo que antes te tomaba horas." },
+      { t: "idea", titulo: "Quién soy", texto: "Soy Karla Vargas Bautista, ingeniera en sistemas computacionales y técnica en informática, y estoy empezando en el mundo de los datos. Desde 2024 doy cursos de Excel en línea a estudiantes y profesionistas. Ahora sumo la inteligencia artificial para que hagas en minutos lo que antes te tomaba horas." },
       { t: "lista", titulo: "Cómo enseño", items: ["Clases grabadas y cortas que puedes ver en el celular", "Sin tareas obligatorias: cada clase deja un reto opcional de 5 minutos", "Usamos Copilot dentro de Excel, o la app gratis al lado, para que no te cueste más", "Ejemplos de oficina con datos inventados: pedidos, entregas, proveedores e inventario"] },
       { t: "tarjetas", titulo: "Cursos", items: [
         { h: "Clase muestra", p: "25 minutos: cómo tener la IA en tu Excel, una fórmula grande sin sabértela y un gráfico en un minuto.", precio: "$99" },
@@ -172,7 +172,7 @@ window.CURSOS = [
     gancho: "En 25 minutos: la IA en tu Excel, una fórmula grande sin sabértela y un gráfico en un minuto.",
     precio: "$99",
     presentacion: "clase-muestra",
-    incluye: ["1 clase en video de 25 minutos", "Archivo de práctica 01_Formulas.xlsx", "Diapositivas de la clase"],
+    incluye: ["1 clase en video de 25 minutos", "1 hora de dudas en vivo y en grupo (fecha por confirmar)", "Archivo de práctica 01_Formulas.xlsx", "Diapositivas de la clase"],
     archivos: { 1: ["01_Formulas.xlsx"] }
   },
   {

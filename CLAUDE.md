@@ -17,7 +17,7 @@ El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karl
 
 ## Lo vigente (29 dic 2026)
 - **Lanzamiento desde el 4 de enero de 2027.** Principiante el 4 de enero; Intermedio el 7 de enero (se termina de grabar el 6).
-- **Todo es grabado.** Sin clases en vivo en grupo. Lo único en vivo es la asesoría personalizada, para quien la pida.
+- **Todo es grabado.** En vivo solo hay dos cosas: la asesoría personalizada y una hora de dudas en grupo incluida en la clase muestra (fecha por confirmar).
 - **Niveles:** Principiante (6 clases, ~60 min) · Intermedio (8 clases, ~3 h, el curso fuerte) · Intermedio con Google (feb–mar) · Avanzado (próximamente).
 - **Precios:** Clase muestra $99 · Principiante $399 · Intermedio $990 · Asesoría personalizada $500 cada una.
   **Lanzamiento hasta el 21 de enero de 2027:** Principiante $299 · Intermedio $699 (la página regresa sola al precio normal).

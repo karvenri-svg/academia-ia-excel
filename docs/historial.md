@@ -14,11 +14,12 @@ Sigue, en este orden:
 4. Subir `01_Formulas.xlsx` a Storage → archivos → `clase-muestra`.
 5. Grabar Principiante (6 clases, abre el 4 de enero).
 
-Por decidir (Karla):
-- $200 de descuento: hoy la página lo da a quien compra Principiante; el guion, a quien toma la clase muestra.
-- Presentarse como "ingeniera en sistemas" (guion) o "Técnica en Informática" (página).
-- Hora de dudas en grupo incluida en la clase muestra de $99.
-- Qué certificación tenía y de qué año.
+Decidido por Karla después:
+- Los $200 de descuento son para quien compra Principiante (no por tomar la clase muestra).
+- Se presenta como ingeniera en sistemas computacionales y técnica en informática, empezando en el mundo de los datos.
+- La clase muestra de $99 incluye una hora de dudas en grupo (falta fecha).
+- Certificación anterior: cree que era de Microsoft Excel 2010. Confirmar antes de mencionarla.
+- Estudia hasta el sábado y graba el domingo 3 de enero.
 
 ## 29 dic 2026 · revisión de la página
 - Se agregan "¿Por qué tomar mis clases?" y la constancia de Intermedio (al entregar el proyecto de la clase 8; emitida por Karla, no oficial).

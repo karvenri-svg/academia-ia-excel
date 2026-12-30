@@ -215,7 +215,7 @@ function vInicio() {
       <p>8 clases · unas 3 horas · proyecto final entregado</p><div class="pie"><span>${esc(P.nombre || '')}</span><span>Fecha y folio</span></div><small>Ejemplo</small></div>
   </div></section>` : ''}
   <section class="band${window.CONSTANCIA ? ' green' : ''}"><div class="wrap split">
-    <div><h2>Quién soy</h2><p style="margin-top:14px">Soy ${esc(P.nombre || 'Karla Vargas Bautista')}. Desde 2024 doy cursos de Excel en línea a estudiantes y profesionistas. Ahora sumo la inteligencia artificial para que hagas en minutos lo que antes te tomaba horas.</p>
+    <div><h2>Quién soy</h2><p style="margin-top:14px">Soy ${esc(P.nombre || 'Karla Vargas Bautista')}, ingeniera en sistemas computacionales y técnica en informática, y estoy empezando en el mundo de los datos. Desde 2024 doy cursos de Excel en línea a estudiantes y profesionistas. Ahora sumo la inteligencia artificial para que hagas en minutos lo que antes te tomaba horas.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px">${contacto('Hola Karla, quiero información de los cursos')}<a class="btn ghost" href="#presentacion">Ver presentación</a></div></div>
     <div class="card"><h3>¿Ya eres alumna o alumno?</h3><p class="mute">Entra con el correo con el que te inscribiste para ver tus clases, archivos y dudas.</p><a class="btn" href="#entrar">Entrar a mis cursos</a></div>
   </div></section>`;

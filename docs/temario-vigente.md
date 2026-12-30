@@ -20,7 +20,7 @@ Si cambias el temario, cámbialo primero en Drive y luego actualiza esta copia.
 ## Precios (Karla, 29 dic 2026)
 | Qué | Precio |
 |---|---|
-| Clase muestra | $99 |
+| Clase muestra (incluye 1 hora de dudas en vivo y en grupo, fecha por confirmar) | $99 |
 | Principiante (videos) | $399 · lanzamiento $299 hasta el 21 de enero de 2027 |
 | Intermedio (videos) | $990 · lanzamiento $699 hasta el 21 de enero de 2027 |
 | Asesoría personalizada | $500 cada una |
