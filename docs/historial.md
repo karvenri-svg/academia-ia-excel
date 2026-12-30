@@ -20,7 +20,8 @@ Decidido por Karla después:
 - La clase muestra de $99 incluye una hora de dudas en grupo (falta fecha).
 - Certificación anterior: cree que era de Microsoft Excel 2010. Confirmar antes de mencionarla.
 - Estudia hasta el sábado y graba la clase muestra el domingo 3 de enero.
-- Principiante se mueve al 11 de enero; la clase muestra abre el 4. Falta decidir si Intermedio (7 de enero) también se mueve.
+- Principiante se mueve al 11 de enero; la clase muestra abre el 4. Intermedio se mueve al 18 de enero.
+- El precio de lanzamiento se alarga al 31 de enero de 2027.
 
 ## 29 dic 2026 · revisión de la página
 - Se agregan "¿Por qué tomar mis clases?" y la constancia de Intermedio (al entregar el proyecto de la clase 8; emitida por Karla, no oficial).

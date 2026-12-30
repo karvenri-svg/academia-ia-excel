@@ -13,7 +13,7 @@ Si cambias el temario, cámbialo primero en Drive y luego actualiza esta copia.
 | Nivel | Para quién | Herramientas | Lanzamiento |
 |---|---|---|---|
 | Principiante (6 clases, unos 60 min) | Quien casi no ha usado Excel | Excel + Copilot | 11 de enero (la clase muestra, el 4) |
-| Intermedio (8 clases, unas 3 h) · el curso fuerte | Quien ya usa Excel en el trabajo | Excel + Copilot + Outlook | 7 de enero (se termina de grabar el 6) |
+| Intermedio (8 clases, unas 3 h) · el curso fuerte | Quien ya usa Excel en el trabajo | Excel + Copilot + Outlook | 18 de enero |
 | Intermedio con Google | Quien trabaja con Google | Google Sheets + Gemini + Gmail | Febrero o marzo |
 | Avanzado | Quien quiere que las tareas se hagan solas y presentar dashboards | Macros, Power Automate, Apps Script, Power BI, Data Studio | Próximamente |
 
@@ -21,8 +21,8 @@ Si cambias el temario, cámbialo primero en Drive y luego actualiza esta copia.
 | Qué | Precio |
 |---|---|
 | Clase muestra (incluye 1 hora de dudas en vivo y en grupo, fecha por confirmar) | $99 |
-| Principiante (videos) | $399 · lanzamiento $299 hasta el 21 de enero de 2027 |
-| Intermedio (videos) | $990 · lanzamiento $699 hasta el 21 de enero de 2027 |
+| Principiante (videos) | $399 · lanzamiento $299 hasta el 31 de enero de 2027 |
+| Intermedio (videos) | $990 · lanzamiento $699 hasta el 31 de enero de 2027 |
 | Asesoría personalizada | $500 cada una |
 | Material de práctica | Por decidir: incluido o con costo extra |
 
