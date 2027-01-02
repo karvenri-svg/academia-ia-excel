@@ -28,6 +28,14 @@ Decidido por Karla después:
 - Principiante se mueve al 11 de enero; la clase muestra abre el 4. Intermedio se mueve al 18 de enero.
 - El precio de lanzamiento se alarga al 31 de enero de 2027.
 
+## 2 ene 2027 · material de práctica
+- El material de práctica va **incluido** en el precio de cada curso (decisión de Karla).
+
+## 29 dic 2026 (noche) · grabaciones en domingo
+- Karla graba solo los domingos (redes y clases): dom 3 ene clase muestra + Principiante 1–6 · dom 10 Intermedio 1–5 · dom 17 Intermedio 6–8.
+- **Intermedio se mueve al lunes 18 de enero** (decisión de Karla). Principiante sigue el 11 de enero.
+- Temario de Drive rehecho con estas fechas (nuevo ID 1OiuBP2r-uUmY2h1Q_hV_u17FcRGsE1Jn1sXY8fK0O7E, con el precio de lanzamiento al 31 de enero; los anteriores se fueron a la papelera).
+
 ## 29 dic 2026 · revisión de la página
 - Se agregan "¿Por qué tomar mis clases?" y la constancia de Intermedio (al entregar el proyecto de la clase 8; emitida por Karla, no oficial).
 - Se corrigen la fórmula de la portada, la hoja en celular, la tarjeta de Avanzado, el botón de asesoría y las etiquetas.
