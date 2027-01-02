@@ -5,8 +5,8 @@ Este repo es la **página de cursos** (membresía) y la **memoria del proyecto d
 El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karlabauv`.
 
 ## Qué manda (fuente única)
-1. **Drive · "1. Temario Excel + IA 2027 (vigente)"** — ID `1mpTYFeKh1P7wKQMmrIAUbe4pq-RAKUnc6xxZERu6Z8Y`
-   (actualizado 29 dic 2026). Copia en `docs/temario-vigente.md`.
+1. **Drive · "1. Temario Excel + IA 2027 (vigente)"** — ID `1OiuBP2r-uUmY2h1Q_hV_u17FcRGsE1Jn1sXY8fK0O7E`
+   (actualizado 2 ene 2027). Copia en `docs/temario-vigente.md`.
 2. Este archivo y `docs/`.
 3. Si algo de un chat viejo, de claude.ai o de otro repo choca con el temario vigente, **manda el temario**.
 
@@ -22,7 +22,7 @@ El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karl
 - **Precios:** Clase muestra $99 · Principiante $399 · Intermedio $990 · Asesoría personalizada $500 cada una.
   **Lanzamiento hasta el 31 de enero de 2027:** Principiante $299 · Intermedio $699 (la página regresa sola al precio normal).
   **$200 de descuento** si ya compró Principiante: se aplica al Intermedio **o** a una asesoría, no a las dos.
-  Material de práctica: por decidir si va incluido o con costo. Los precios **no van en anuncios**: se dan por mensaje.
+  Material de práctica: incluido en el precio de cada curso. Los precios **no van en anuncios**: se dan por mensaje.
 - **Cobro:** link de Mercado Pago (tarjeta) o transferencia. Nunca escribir número de tarjeta en ningún texto.
 - **Canal principal: Facebook** (página, grupos, Marketplace). Instagram después, para dar confianza.
 - **Herramienta:** Copilot dentro de Excel + la app gratis de Copilot (o ChatGPT gratis) al lado, para que a nadie le cueste más.
@@ -61,8 +61,9 @@ El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karl
 | Qué | Dónde |
 |---|---|
 | Drive · Cursos Excel + IA 2027 (carpeta) | 1wUTjpEj_QFP1flAeyX_r4nZEyildaRDk |
-| Drive · Temario vigente | 1mpTYFeKh1P7wKQMmrIAUbe4pq-RAKUnc6xxZERu6Z8Y |
+| Drive · Temario vigente | 1OiuBP2r-uUmY2h1Q_hV_u17FcRGsE1Jn1sXY8fK0O7E |
 | Drive · Material por nivel (logística) | 1uH0H36l4SjAkZJW82jveR8mVGZhh9tw0 |
+| Drive · Guion v2 de la clase muestra ("El caso del bono") | 10gH4qzRVc_uS5KHSyvDrA7GIiKz83Oeni3RIAblQXog |
 | Drive · Archivos de práctica (01, 02, 03) | 1nTXGtHtu_BYbRMj3NjeEYzri1TSsg9rr |
 | Drive · Carpeta de cursos anteriores ("EXCEL") | 1votK3_bPBRFKTjT3wPRDtT0ukl8pTs-Q |
 | Repo de redes (Lila) | https://github.com/karvenri-svg/redes_sociales_karlabauv |

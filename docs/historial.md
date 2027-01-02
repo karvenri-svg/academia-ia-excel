@@ -3,6 +3,11 @@
 Resumen del chat de planeación (30 nov – 28 dic 2026) y de lo que Karla decidió después.
 Lo más reciente va arriba. **Lo vigente está en `docs/temario-vigente.md`.**
 
+## 2 ene 2027
+- Karla cambia la bienvenida del guion y pide un ejercicio más difícil y llamativo. Guion v2: "El caso del bono".
+  Con todos los pedidos gana Bajío; sin cancelados gana Centro; contando solo Entregados vuelve a ganar Bajío (reto del alumno).
+- Temario nuevo en Drive: material de práctica incluido en el precio.
+
 ## 28 dic 2026 (noche) · dónde nos quedamos
 Hecho: página pública en GitHub Pages, Supabase conectado con permisos probados, y Karla ya entra al Panel.
 No se difunde el enlace hasta tener el video de la clase muestra.

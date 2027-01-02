@@ -24,7 +24,7 @@ Si cambias el temario, cámbialo primero en Drive y luego actualiza esta copia.
 | Principiante (videos) | $399 · lanzamiento $299 hasta el 31 de enero de 2027 |
 | Intermedio (videos) | $990 · lanzamiento $699 hasta el 31 de enero de 2027 |
 | Asesoría personalizada | $500 cada una |
-| Material de práctica | Por decidir: incluido o con costo extra |
+| Material de práctica | Incluido en el precio de cada curso |
 
 Descuento de $200 si ya compró Principiante. Se aplica al Intermedio o a una asesoría, solo a uno de los dos.
 Cobro: link de Mercado Pago (tarjeta) o transferencia. Los precios no van en los anuncios: se dan por mensaje.
