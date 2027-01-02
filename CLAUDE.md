@@ -63,7 +63,7 @@ El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karl
 | Drive · Cursos Excel + IA 2027 (carpeta) | 1wUTjpEj_QFP1flAeyX_r4nZEyildaRDk |
 | Drive · Temario vigente | 1OiuBP2r-uUmY2h1Q_hV_u17FcRGsE1Jn1sXY8fK0O7E |
 | Drive · Material por nivel (logística) | 1uH0H36l4SjAkZJW82jveR8mVGZhh9tw0 |
-| Drive · Guion v2 de la clase muestra ("El caso del bono") | 10gH4qzRVc_uS5KHSyvDrA7GIiKz83Oeni3RIAblQXog |
+| Drive · Guion de la clase muestra ("El caso del bono") | 19RS7QGa91cbSSjY_Idvzi1uSu-j8HeCVPNIYjeZJaOc |
 | Drive · Archivos de práctica (01, 02, 03) | 1nTXGtHtu_BYbRMj3NjeEYzri1TSsg9rr |
 | Drive · Carpeta de cursos anteriores ("EXCEL") | 1votK3_bPBRFKTjT3wPRDtT0ukl8pTs-Q |
 | Repo de redes (Lila) | https://github.com/karvenri-svg/redes_sociales_karlabauv |

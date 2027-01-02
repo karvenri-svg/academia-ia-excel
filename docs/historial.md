@@ -4,7 +4,8 @@ Resumen del chat de planeación (30 nov – 28 dic 2026) y de lo que Karla decid
 Lo más reciente va arriba. **Lo vigente está en `docs/temario-vigente.md`.**
 
 ## 2 ene 2027
-- Karla cambia la bienvenida del guion y pide un ejercicio más difícil y llamativo. Guion v2: "El caso del bono".
+- Karla cambia la bienvenida del guion y pide un ejercicio más difícil y llamativo. Ejercicio nuevo: "El caso del bono", en el mismo guion de siempre.
+  Karla no quiere archivos nuevos: los cambios se hacen dentro del documento que ya existe (conector Google Docs).
   Con todos los pedidos gana Bajío; sin cancelados gana Centro; contando solo Entregados vuelve a ganar Bajío (reto del alumno).
 - Temario nuevo en Drive: material de práctica incluido en el precio.
 
