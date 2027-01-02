@@ -23,6 +23,9 @@ Decidido por Karla después:
 - Principiante se mueve al 11 de enero; la clase muestra abre el 4. Intermedio se mueve al 18 de enero.
 - El precio de lanzamiento se alarga al 31 de enero de 2027.
 
+## 2 ene 2027 · material de práctica
+- El material de práctica va **incluido** en el precio de cada curso (decisión de Karla).
+
 ## 29 dic 2026 (noche) · grabaciones en domingo
 - Karla graba solo los domingos (redes y clases): dom 3 ene clase muestra + Principiante 1–6 · dom 10 Intermedio 1–5 · dom 17 Intermedio 6–8.
 - **Intermedio se mueve al lunes 18 de enero** (decisión de Karla). Principiante sigue el 11 de enero.
