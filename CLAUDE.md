@@ -6,7 +6,7 @@ El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karl
 
 ## Qué manda (fuente única)
 1. **Drive · "1. Temario Excel + IA 2027 (vigente)"** — ID `1OiuBP2r-uUmY2h1Q_hV_u17FcRGsE1Jn1sXY8fK0O7E`
-   (actualizado 29 dic 2026, noche). Copia en `docs/temario-vigente.md`.
+   (actualizado 2 ene 2027). Copia en `docs/temario-vigente.md`.
 2. Este archivo y `docs/`.
 3. Si algo de un chat viejo, de claude.ai o de otro repo choca con el temario vigente, **manda el temario**.
 
@@ -16,13 +16,13 @@ El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karl
 - Precios viejos: 390, 790, 1,390, 1,690, 1,990.
 
 ## Lo vigente (29 dic 2026)
-- **Lanzamiento desde el 4 de enero de 2027.** Clase muestra el 4 de enero; Principiante el 11 de enero; **Intermedio el 18 de enero** (Karla graba solo los domingos; el Intermedio se termina de grabar el domingo 17).
+- **Lanzamiento desde el 4 de enero de 2027.** Clase muestra el 4 de enero; Principiante el 11 de enero; Intermedio el 18 de enero.
 - **Todo es grabado.** En vivo solo hay dos cosas: la asesoría personalizada y una hora de dudas en grupo incluida en la clase muestra (fecha por confirmar).
 - **Niveles:** Principiante (6 clases, ~60 min) · Intermedio (8 clases, ~3 h, el curso fuerte) · Intermedio con Google (feb–mar) · Avanzado (próximamente).
 - **Precios:** Clase muestra $99 · Principiante $399 · Intermedio $990 · Asesoría personalizada $500 cada una.
   **Lanzamiento hasta el 31 de enero de 2027:** Principiante $299 · Intermedio $699 (la página regresa sola al precio normal).
   **$200 de descuento** si ya compró Principiante: se aplica al Intermedio **o** a una asesoría, no a las dos.
-  Material de práctica: **incluido** en el precio (Karla, 2 ene 2027). Los precios **no van en anuncios**: se dan por mensaje.
+  Material de práctica: incluido en el precio de cada curso. Los precios **no van en anuncios**: se dan por mensaje.
 - **Cobro:** link de Mercado Pago (tarjeta) o transferencia. Nunca escribir número de tarjeta en ningún texto.
 - **Canal principal: Facebook** (página, grupos, Marketplace). Instagram después, para dar confianza.
 - **Herramienta:** Copilot dentro de Excel + la app gratis de Copilot (o ChatGPT gratis) al lado, para que a nadie le cueste más.
@@ -63,6 +63,7 @@ El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karl
 | Drive · Cursos Excel + IA 2027 (carpeta) | 1wUTjpEj_QFP1flAeyX_r4nZEyildaRDk |
 | Drive · Temario vigente | 1OiuBP2r-uUmY2h1Q_hV_u17FcRGsE1Jn1sXY8fK0O7E |
 | Drive · Material por nivel (logística) | 1uH0H36l4SjAkZJW82jveR8mVGZhh9tw0 |
+| Drive · Guion v2 de la clase muestra ("El caso del bono") | 10gH4qzRVc_uS5KHSyvDrA7GIiKz83Oeni3RIAblQXog |
 | Drive · Archivos de práctica (01, 02, 03) | 1nTXGtHtu_BYbRMj3NjeEYzri1TSsg9rr |
 | Drive · Carpeta de cursos anteriores ("EXCEL") | 1votK3_bPBRFKTjT3wPRDtT0ukl8pTs-Q |
 | Repo de redes (Lila) | https://github.com/karvenri-svg/redes_sociales_karlabauv |
