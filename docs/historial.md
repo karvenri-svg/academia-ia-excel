@@ -29,7 +29,7 @@ Decidido por Karla después:
 ## 29 dic 2026 (noche) · grabaciones en domingo
 - Karla graba solo los domingos (redes y clases): dom 3 ene clase muestra + Principiante 1–6 · dom 10 Intermedio 1–5 · dom 17 Intermedio 6–8.
 - **Intermedio se mueve al lunes 18 de enero** (decisión de Karla). Principiante sigue el 11 de enero.
-- Temario de Drive rehecho con estas fechas (nuevo ID 1T9DdpFrEojdQmEqtOoDkxwNh1JyWVwEYQdc4kreUv2w, con el precio de lanzamiento al 31 de enero; los anteriores se fueron a la papelera).
+- Temario de Drive rehecho con estas fechas (nuevo ID 1OiuBP2r-uUmY2h1Q_hV_u17FcRGsE1Jn1sXY8fK0O7E, con el precio de lanzamiento al 31 de enero; los anteriores se fueron a la papelera).
 
 ## 29 dic 2026 · revisión de la página
 - Se agregan "¿Por qué tomar mis clases?" y la constancia de Intermedio (al entregar el proyecto de la clase 8; emitida por Karla, no oficial).

@@ -5,7 +5,7 @@ Este repo es la **página de cursos** (membresía) y la **memoria del proyecto d
 El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karlabauv`.
 
 ## Qué manda (fuente única)
-1. **Drive · "1. Temario Excel + IA 2027 (vigente)"** — ID `1T9DdpFrEojdQmEqtOoDkxwNh1JyWVwEYQdc4kreUv2w`
+1. **Drive · "1. Temario Excel + IA 2027 (vigente)"** — ID `1OiuBP2r-uUmY2h1Q_hV_u17FcRGsE1Jn1sXY8fK0O7E`
    (actualizado 29 dic 2026, noche). Copia en `docs/temario-vigente.md`.
 2. Este archivo y `docs/`.
 3. Si algo de un chat viejo, de claude.ai o de otro repo choca con el temario vigente, **manda el temario**.
@@ -61,7 +61,7 @@ El contenido de redes sociales lo lleva **Lila** en el repo `redes_sociales_karl
 | Qué | Dónde |
 |---|---|
 | Drive · Cursos Excel + IA 2027 (carpeta) | 1wUTjpEj_QFP1flAeyX_r4nZEyildaRDk |
-| Drive · Temario vigente | 1T9DdpFrEojdQmEqtOoDkxwNh1JyWVwEYQdc4kreUv2w |
+| Drive · Temario vigente | 1OiuBP2r-uUmY2h1Q_hV_u17FcRGsE1Jn1sXY8fK0O7E |
 | Drive · Material por nivel (logística) | 1uH0H36l4SjAkZJW82jveR8mVGZhh9tw0 |
 | Drive · Archivos de práctica (01, 02, 03) | 1nTXGtHtu_BYbRMj3NjeEYzri1TSsg9rr |
 | Drive · Carpeta de cursos anteriores ("EXCEL") | 1votK3_bPBRFKTjT3wPRDtT0ukl8pTs-Q |
